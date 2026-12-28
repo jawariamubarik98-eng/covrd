@@ -1,0 +1,4 @@
+session_predicted,session_asked,n,MAE_median,MAE_answer,error_reduction_pct,pct_ci_low,pct_ci_high,AUC_sickest_quarter,AUC_ci_low,AUC_ci_high,spearman,spearman_ci_low,spearman_ci_high
+2,1,50,14.7356,12.5669,14.7174,2.8158,24.5973,0.7956,0.6392,0.9187,0.5044,0.2842,0.6656
+3,1,44,17.0,12.458,26.7177,-2.3089,47.8875,0.8209,0.6818,0.9368,0.6994,0.487,0.839
+3,2,44,17.0,14.5352,14.4986,-3.4541,27.8836,0.7782,0.6278,0.9036,0.625,0.3764,0.792
