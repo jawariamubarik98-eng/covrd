@@ -1,0 +1,6 @@
+information,median_regression,ridge,support_vector,random_forest,gradient_boosting
+Phase,17.0177,18.3012,17.0278,18.3008,17.028
+"Phase, physiology",18.8051,19.2407,17.4509,19.6997,18.6353
+"Phase, answer",9.6912,9.8641,10.0443,10.1091,9.9771
+"Phase, answer, physiology",10.0995,10.3486,11.5054,10.2849,10.4915
+"Phase, physiology (people shared between training and test)",17.8186,18.5237,16.6676,18.1336,16.1289

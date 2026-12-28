@@ -1,0 +1,5 @@
+earlier_question,later_question,difference_in_error_reduction_pct_points,ci_low,ci_high
+1 to 2,3 to 4,25.3059,2.8966,45.9123
+1 to 2,2 to 3,20.7818,5.2766,36.3768
+2 to 3,3 to 4,4.524,-13.5864,20.4964
+1 to 3,2 to 4,21.4396,1.1864,40.9508

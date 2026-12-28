@@ -1,0 +1,7 @@
+score_after_phase_3,MAE_phase_4,gain_over_median,ci_low,ci_high
+None (median),25.5717,,,
+Workload,21.8132,3.7584,-0.8465,8.6109
+Stress,20.8413,4.7304,-0.8035,10.2484
+Workload and stress,20.2682,5.3035,-0.3746,10.8143
+Sickness,12.1989,13.3728,7.3833,20.1695
+"Sickness, workload and stress",13.2155,12.3561,6.3981,19.1108

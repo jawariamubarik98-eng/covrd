@@ -1,0 +1,13 @@
+estimator,phase,concordance,pairs
+Self-report,2,0.7327,245
+Self-report,3,0.8219,233
+Self-report,4,0.8388,245
+Physiological,2,0.4245,245
+Physiological,3,0.4464,233
+Physiological,4,0.4041,245
+Reliability-aware,2,0.5408,245
+Reliability-aware,3,0.573,233
+Reliability-aware,4,0.602,245
+"Self-report, gated physiology",2,0.7367,245
+"Self-report, gated physiology",3,0.8262,233
+"Self-report, gated physiology",4,0.8388,245

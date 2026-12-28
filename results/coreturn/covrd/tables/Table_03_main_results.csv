@@ -1,0 +1,10 @@
+estimator,MAE,RMSE,R2,bias,within_phase_concordance,concordance_ci_low,concordance_ci_high,gain_over_phase_median,gain_ci_low,gain_ci_high
+Training median,15.8201,25.4782,-0.1546,-9.2029,0.5,0.5,0.5,-1.3701,-2.352,-0.3928
+Phase median (reference),14.45,22.3709,0.1099,-6.2848,0.5,0.5,0.5,0.0,,
+Phase mean (not in the table),15.4703,21.3279,0.1909,0.0169,0.5,0.5,0.5,-1.0203,-2.4119,0.366
+Physiological,17.1684,22.8731,0.0694,1.2922,0.4246,0.3209,0.538,-2.7184,-4.4227,-1.0878
+Reliability-aware,14.3312,21.7313,0.16,-5.2308,0.5719,0.4835,0.6491,0.1188,-0.3698,0.5865
+"Previous score, unchanged",10.1233,16.0166,0.5437,-7.7949,0.7974,0.7119,0.8646,4.3267,2.3664,6.4298
+Self-report,8.8383,13.4974,0.676,-2.9337,0.7974,0.7119,0.8646,5.6117,3.503,7.8331
+"Self-report, physiology always added (Table 9)",9.7038,13.618,0.6701,0.4426,0.769,0.6821,0.8372,4.7462,2.4295,7.1712
+"Self-report, gated physiology",8.8113,13.4456,0.6784,-2.8496,0.8001,0.7178,0.8644,5.6387,3.5178,7.8713

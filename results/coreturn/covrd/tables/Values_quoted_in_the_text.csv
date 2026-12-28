@@ -1,0 +1,52 @@
+section,result,value,ci_low,ci_high,n,unit
+Results A. Self-report,Self-report better than physiological,8.3301,6.2101,10.5163,204,points
+Results A. Self-report,Self-report better than reliability-aware,5.4929,3.5065,7.6408,204,points
+Results A. Self-report,Fitted line better than the previous score unchanged,1.285,0.2489,2.3362,204,points
+Results A. Self-report,Bias of the previous score unchanged,-7.7949,,,204,points
+Results B. Ranking,"Concordance, self-report minus physiological",0.3728,0.2176,0.5125,723,concordance
+Results C. Person by person,People for whom the self-report was more accurate,38.0,,,52,people
+Results C. Person by person,Median gain over people,5.2555,,,52,points
+Results C. Person by person,Largest gain,38.2037,,,,points
+Results C. Person by person,Median loss among people who lost,-3.0439,,,14,points
+Results C. Person by person,Largest loss,-10.4886,,,,points
+Results C. Redraws,"Self-report over phase median, mean gain (range in ci columns)",5.5409,4.4919,6.3109,200,points
+Results C. Redraws,"Self-report over phase median, share of redraws with a gain",100.0,,,200,%
+Results C. Redraws,"Physiological over phase median, mean gain (range in ci columns)",-2.2542,-3.7216,-1.2227,200,points
+Results C. Redraws,"Physiological over phase median, share of redraws with a gain",0.0,,,200,%
+Results C. Redraws,"Reliability-aware over phase median, mean gain (range in ci columns)",-0.1077,-1.3909,0.2661,200,points
+Results C. Redraws,"Reliability-aware over phase median, share of redraws with a gain",30.0,,,200,%
+Results C. Redraws,"Reliability-aware over physiological, mean gain (range in ci columns)",2.1465,1.0608,3.767,200,points
+Results C. Redraws,"Reliability-aware over physiological, share of redraws with a gain",100.0,,,200,%
+Results C. Redraws,Self-report interval excludes zero,100.0,,,200,%
+Results D. Warning,"Median score after Phase 1, sickest quarter",9.3,,,15,points
+Results D. Warning,"Median score after Phase 1, all others",5.7,,,45,points
+Results D. Warning,"Median score after Phase 2, sickest quarter",20.6,,,15,points
+Results D. Warning,"Median score after Phase 2, all others",7.0,,,45,points
+Results D. Warning,"Median score after Phase 3, sickest quarter",50.3,,,15,points
+Results D. Warning,"Median score after Phase 3, all others",8.7,,,45,points
+Results D. Warning,"Median score after Phase 4, sickest quarter",84.0,,,15,points
+Results D. Warning,"Median score after Phase 4, all others",18.2,,,45,points
+Results D. Warning,"One item (general discomfort) after Phase 2, gain for Phase 4",6.7275,1.3716,12.6065,60,points
+Results D. Warning,"One item (general discomfort) after Phase 2, AUC",0.8341,0.703,0.9449,60,AUC
+Results E. Timing,"Questionnaire before exposure carried forward, gain over phase median",-6.1211,-8.4085,-3.6068,204,points
+Results F. Scale habit,Sickness score better than workload and stress combined,8.0693,3.454,13.041,60,points
+Results F. Scale habit,"Spearman, sickness Phase 3 with Phase 4",0.8434,0.7353,0.9058,60,correlation
+Results F. Scale habit,Partial rank correlation given workload and stress,0.7536,0.5849,0.8543,60,correlation
+Results F. Scale habit,"Spearman, workload Phase 3 with sickness Phase 4",0.5429,0.3191,0.7115,60,correlation
+Results F. Scale habit,"Spearman, stress Phase 3 with sickness Phase 4",0.4784,0.2644,0.6541,60,correlation
+Results G. Conditions,"Assigned condition alone, gain over the median",-0.1433,-2.8567,2.5317,60,points
+Results H. Physiology,Largest gated gain (EEG+Resp. added to the self-report),0.0784,0.0044,0.1624,204,points
+Results I. Information and algorithm,Share of the variation in error explained by information,98.1031,,,,%
+Results I. Information and algorithm,Share of the variation in error explained by learning algorithm,0.4559,,,,%
+Results I. Information and algorithm,Share of the variation in error explained by interaction,1.441,,,,%
+Results I. Information and algorithm,"Boosting with physiology, error for new people minus phase-only boosting",1.6074,,,155,points
+Results I. Information and algorithm,"Boosting with physiology, phase-only error minus error when people are shared",0.899,,,155,points
+Results I. Information and algorithm,"Apparent improvement from sharing people, smallest of five algorithms",0.717,,,155,points
+Results I. Information and algorithm,"Apparent improvement from sharing people, largest of five algorithms",2.5064,,,155,points
+Discussion,"Intraclass correlation of within-phase ranks, Phases 1-4",0.7,0.5829,0.7895,60,ICC
+Discussion,"Intraclass correlation of within-phase ranks, Phases 2-4",0.8565,0.7939,0.8979,60,ICC
+Discussion,"Asking after Phase 3 instead of Phase 2, gain for Phase 4",3.5507,-1.0024,8.4603,60,points
+Discussion,"Personal traits (age band, sex, VR use, anxiety), gain over the median",-2.5516,-5.1443,0.1244,60,points
+Discussion,Phase 2 answer better than personal traits,12.3736,8.0576,16.7967,60,points
+Limitations,"General discomfort after Phase 4, median in the COVRD release",4.35,,,60,item points (0-10)
+Limitations,"General discomfort after Phase 4, median in the data paper",3.85,,,,item points (0-10)
