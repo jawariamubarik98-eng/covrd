@@ -1,0 +1,2501 @@
+repetition,fold,information,algorithm,sum_absolute_error,n
+0,0,Phase,median,474.2,33
+0,1,Phase,median,577.4,33
+0,2,Phase,median,589.4,29
+0,3,Phase,median,561.6,30
+0,4,Phase,median,437.4,30
+0,0,Phase,ridge,525.7114,33
+0,1,Phase,ridge,684.0696,33
+0,2,Phase,ridge,559.712,29
+0,3,Phase,ridge,572.878,30
+0,4,Phase,ridge,459.9704,30
+0,0,Phase,svr,473.9005,33
+0,1,Phase,svr,576.3841,33
+0,2,Phase,svr,577.7,29
+0,3,Phase,svr,566.0017,30
+0,4,Phase,svr,435.7995,30
+0,0,Phase,forest,521.8505,33
+0,1,Phase,forest,686.9268,33
+0,2,Phase,forest,561.6542,29
+0,3,Phase,forest,571.8135,30
+0,4,Phase,forest,459.9972,30
+0,0,Phase,boost,474.2008,33
+0,1,Phase,boost,579.9489,33
+0,2,Phase,boost,582.3986,29
+0,3,Phase,boost,565.4915,30
+0,4,Phase,boost,436.5995,30
+0,0,"Phase, physiology",median,471.3897,33
+0,1,"Phase, physiology",median,647.384,33
+0,2,"Phase, physiology",median,613.0996,29
+0,3,"Phase, physiology",median,627.5398,30
+0,4,"Phase, physiology",median,507.1043,30
+0,0,"Phase, physiology",ridge,527.6417,33
+0,1,"Phase, physiology",ridge,756.0395,33
+0,2,"Phase, physiology",ridge,574.6531,29
+0,3,"Phase, physiology",ridge,602.3828,30
+0,4,"Phase, physiology",ridge,505.9818,30
+0,0,"Phase, physiology",svr,432.8246,33
+0,1,"Phase, physiology",svr,585.2494,33
+0,2,"Phase, physiology",svr,578.0504,29
+0,3,"Phase, physiology",svr,629.6178,30
+0,4,"Phase, physiology",svr,419.1378,30
+0,0,"Phase, physiology",forest,492.7363,33
+0,1,"Phase, physiology",forest,685.9277,33
+0,2,"Phase, physiology",forest,558.198,29
+0,3,"Phase, physiology",forest,672.9764,30
+0,4,"Phase, physiology",forest,518.3754,30
+0,0,"Phase, physiology",boost,471.7253,33
+0,1,"Phase, physiology",boost,595.6684,33
+0,2,"Phase, physiology",boost,517.1,29
+0,3,"Phase, physiology",boost,628.6944,30
+0,4,"Phase, physiology",boost,460.3686,30
+0,0,"Phase, answer",median,302.1453,33
+0,1,"Phase, answer",median,328.4779,33
+0,2,"Phase, answer",median,272.8822,29
+0,3,"Phase, answer",median,310.0748,30
+0,4,"Phase, answer",median,282.1095,30
+0,0,"Phase, answer",ridge,331.5761,33
+0,1,"Phase, answer",ridge,341.9891,33
+0,2,"Phase, answer",ridge,258.6819,29
+0,3,"Phase, answer",ridge,283.2812,30
+0,4,"Phase, answer",ridge,299.6947,30
+0,0,"Phase, answer",svr,338.9532,33
+0,1,"Phase, answer",svr,363.7138,33
+0,2,"Phase, answer",svr,223.8491,29
+0,3,"Phase, answer",svr,301.8662,30
+0,4,"Phase, answer",svr,295.8667,30
+0,0,"Phase, answer",forest,361.1399,33
+0,1,"Phase, answer",forest,344.5367,33
+0,2,"Phase, answer",forest,312.553,29
+0,3,"Phase, answer",forest,296.4987,30
+0,4,"Phase, answer",forest,301.2516,30
+0,0,"Phase, answer",boost,352.2583,33
+0,1,"Phase, answer",boost,365.5669,33
+0,2,"Phase, answer",boost,248.894,29
+0,3,"Phase, answer",boost,303.3607,30
+0,4,"Phase, answer",boost,289.2202,30
+0,0,"Phase, answer, physiology",median,307.9335,33
+0,1,"Phase, answer, physiology",median,334.8972,33
+0,2,"Phase, answer, physiology",median,298.9399,29
+0,3,"Phase, answer, physiology",median,322.0905,30
+0,4,"Phase, answer, physiology",median,304.2945,30
+0,0,"Phase, answer, physiology",ridge,350.6521,33
+0,1,"Phase, answer, physiology",ridge,355.0945,33
+0,2,"Phase, answer, physiology",ridge,264.5131,29
+0,3,"Phase, answer, physiology",ridge,315.7854,30
+0,4,"Phase, answer, physiology",ridge,320.823,30
+0,0,"Phase, answer, physiology",svr,375.1744,33
+0,1,"Phase, answer, physiology",svr,411.168,33
+0,2,"Phase, answer, physiology",svr,297.9119,29
+0,3,"Phase, answer, physiology",svr,391.8931,30
+0,4,"Phase, answer, physiology",svr,317.0349,30
+0,0,"Phase, answer, physiology",forest,362.2543,33
+0,1,"Phase, answer, physiology",forest,343.7145,33
+0,2,"Phase, answer, physiology",forest,308.1673,29
+0,3,"Phase, answer, physiology",forest,277.979,30
+0,4,"Phase, answer, physiology",forest,327.189,30
+0,0,"Phase, answer, physiology",boost,317.7035,33
+0,1,"Phase, answer, physiology",boost,380.3887,33
+0,2,"Phase, answer, physiology",boost,224.143,29
+0,3,"Phase, answer, physiology",boost,308.2666,30
+0,4,"Phase, answer, physiology",boost,354.9981,30
+0,0,"Phase, physiology (people shared between training and test)",median,743.5065,31
+0,1,"Phase, physiology (people shared between training and test)",median,571.3524,31
+0,2,"Phase, physiology (people shared between training and test)",median,351.309,31
+0,3,"Phase, physiology (people shared between training and test)",median,569.1358,31
+0,4,"Phase, physiology (people shared between training and test)",median,518.8454,31
+0,0,"Phase, physiology (people shared between training and test)",ridge,753.6261,31
+0,1,"Phase, physiology (people shared between training and test)",ridge,644.9146,31
+0,2,"Phase, physiology (people shared between training and test)",ridge,386.7849,31
+0,3,"Phase, physiology (people shared between training and test)",ridge,520.8735,31
+0,4,"Phase, physiology (people shared between training and test)",ridge,525.5348,31
+0,0,"Phase, physiology (people shared between training and test)",svr,689.4363,31
+0,1,"Phase, physiology (people shared between training and test)",svr,530.7596,31
+0,2,"Phase, physiology (people shared between training and test)",svr,268.0888,31
+0,3,"Phase, physiology (people shared between training and test)",svr,565.444,31
+0,4,"Phase, physiology (people shared between training and test)",svr,474.9833,31
+0,0,"Phase, physiology (people shared between training and test)",forest,687.8867,31
+0,1,"Phase, physiology (people shared between training and test)",forest,566.0116,31
+0,2,"Phase, physiology (people shared between training and test)",forest,379.3628,31
+0,3,"Phase, physiology (people shared between training and test)",forest,483.9861,31
+0,4,"Phase, physiology (people shared between training and test)",forest,503.9344,31
+0,0,"Phase, physiology (people shared between training and test)",boost,621.1573,31
+0,1,"Phase, physiology (people shared between training and test)",boost,487.6409,31
+0,2,"Phase, physiology (people shared between training and test)",boost,290.895,31
+0,3,"Phase, physiology (people shared between training and test)",boost,475.6775,31
+0,4,"Phase, physiology (people shared between training and test)",boost,498.6815,31
+1,0,Phase,median,445.5,33
+1,1,Phase,median,512.3,33
+1,2,Phase,median,517.4,30
+1,3,Phase,median,448.9,29
+1,4,Phase,median,693.3,30
+1,0,Phase,ridge,501.8485,33
+1,1,Phase,ridge,646.1082,33
+1,2,Phase,ridge,525.6807,30
+1,3,Phase,ridge,454.8876,29
+1,4,Phase,ridge,686.7,30
+1,0,Phase,svr,445.1984,33
+1,1,Phase,svr,509.7841,33
+1,2,Phase,svr,517.4005,30
+1,3,Phase,svr,447.5004,29
+1,4,Phase,svr,693.6997,30
+1,0,Phase,forest,502.5482,33
+1,1,Phase,forest,646.8945,33
+1,2,Phase,forest,524.8214,30
+1,3,Phase,forest,455.2292,29
+1,4,Phase,forest,686.7,30
+1,0,Phase,boost,446.3491,33
+1,1,Phase,boost,514.3989,33
+1,2,Phase,boost,517.4194,30
+1,3,Phase,boost,447.9592,29
+1,4,Phase,boost,693.5873,30
+1,0,"Phase, physiology",median,480.3702,33
+1,1,"Phase, physiology",median,653.6394,33
+1,2,"Phase, physiology",median,572.6371,30
+1,3,"Phase, physiology",median,446.988,29
+1,4,"Phase, physiology",median,730.228,30
+1,0,"Phase, physiology",ridge,506.5211,33
+1,1,"Phase, physiology",ridge,702.9931,33
+1,2,"Phase, physiology",ridge,532.6661,30
+1,3,"Phase, physiology",ridge,471.5183,29
+1,4,"Phase, physiology",ridge,714.7415,30
+1,0,"Phase, physiology",svr,421.0518,33
+1,1,"Phase, physiology",svr,523.8778,33
+1,2,"Phase, physiology",svr,529.9516,30
+1,3,"Phase, physiology",svr,446.2586,29
+1,4,"Phase, physiology",svr,656.9349,30
+1,0,"Phase, physiology",forest,634.0022,33
+1,1,"Phase, physiology",forest,707.7657,33
+1,2,"Phase, physiology",forest,531.3462,30
+1,3,"Phase, physiology",forest,452.6113,29
+1,4,"Phase, physiology",forest,709.6068,30
+1,0,"Phase, physiology",boost,589.2478,33
+1,1,"Phase, physiology",boost,639.8476,33
+1,2,"Phase, physiology",boost,520.4597,30
+1,3,"Phase, physiology",boost,424.0693,29
+1,4,"Phase, physiology",boost,678.134,30
+1,0,"Phase, answer",median,209.2281,33
+1,1,"Phase, answer",median,354.6629,33
+1,2,"Phase, answer",median,312.248,30
+1,3,"Phase, answer",median,285.3587,29
+1,4,"Phase, answer",median,324.1769,30
+1,0,"Phase, answer",ridge,250.8115,33
+1,1,"Phase, answer",ridge,354.5751,33
+1,2,"Phase, answer",ridge,297.5663,30
+1,3,"Phase, answer",ridge,276.8567,29
+1,4,"Phase, answer",ridge,330.9715,30
+1,0,"Phase, answer",svr,233.0805,33
+1,1,"Phase, answer",svr,306.6481,33
+1,2,"Phase, answer",svr,310.2326,30
+1,3,"Phase, answer",svr,299.6493,29
+1,4,"Phase, answer",svr,368.2194,30
+1,0,"Phase, answer",forest,281.3603,33
+1,1,"Phase, answer",forest,328.5238,33
+1,2,"Phase, answer",forest,333.2805,30
+1,3,"Phase, answer",forest,304.2126,29
+1,4,"Phase, answer",forest,309.5904,30
+1,0,"Phase, answer",boost,284.5526,33
+1,1,"Phase, answer",boost,311.7336,33
+1,2,"Phase, answer",boost,320.9787,30
+1,3,"Phase, answer",boost,308.1125,29
+1,4,"Phase, answer",boost,279.6626,30
+1,0,"Phase, answer, physiology",median,198.8273,33
+1,1,"Phase, answer, physiology",median,411.1537,33
+1,2,"Phase, answer, physiology",median,305.2062,30
+1,3,"Phase, answer, physiology",median,284.9192,29
+1,4,"Phase, answer, physiology",median,331.7695,30
+1,0,"Phase, answer, physiology",ridge,242.7247,33
+1,1,"Phase, answer, physiology",ridge,360.8777,33
+1,2,"Phase, answer, physiology",ridge,324.4769,30
+1,3,"Phase, answer, physiology",ridge,288.0253,29
+1,4,"Phase, answer, physiology",ridge,362.347,30
+1,0,"Phase, answer, physiology",svr,283.0827,33
+1,1,"Phase, answer, physiology",svr,333.6233,33
+1,2,"Phase, answer, physiology",svr,317.1446,30
+1,3,"Phase, answer, physiology",svr,323.5267,29
+1,4,"Phase, answer, physiology",svr,422.9732,30
+1,0,"Phase, answer, physiology",forest,265.2468,33
+1,1,"Phase, answer, physiology",forest,326.5717,33
+1,2,"Phase, answer, physiology",forest,364.6896,30
+1,3,"Phase, answer, physiology",forest,288.3239,29
+1,4,"Phase, answer, physiology",forest,316.3703,30
+1,0,"Phase, answer, physiology",boost,288.4288,33
+1,1,"Phase, answer, physiology",boost,303.0481,33
+1,2,"Phase, answer, physiology",boost,369.0971,30
+1,3,"Phase, answer, physiology",boost,311.9518,29
+1,4,"Phase, answer, physiology",boost,324.3494,30
+1,0,"Phase, physiology (people shared between training and test)",median,535.0003,31
+1,1,"Phase, physiology (people shared between training and test)",median,410.4676,31
+1,2,"Phase, physiology (people shared between training and test)",median,719.6393,31
+1,3,"Phase, physiology (people shared between training and test)",median,554.2646,31
+1,4,"Phase, physiology (people shared between training and test)",median,515.278,31
+1,0,"Phase, physiology (people shared between training and test)",ridge,604.6573,31
+1,1,"Phase, physiology (people shared between training and test)",ridge,464.5142,31
+1,2,"Phase, physiology (people shared between training and test)",ridge,715.52,31
+1,3,"Phase, physiology (people shared between training and test)",ridge,593.202,31
+1,4,"Phase, physiology (people shared between training and test)",ridge,537.4154,31
+1,0,"Phase, physiology (people shared between training and test)",svr,470.1891,31
+1,1,"Phase, physiology (people shared between training and test)",svr,328.378,31
+1,2,"Phase, physiology (people shared between training and test)",svr,681.3035,31
+1,3,"Phase, physiology (people shared between training and test)",svr,541.9601,31
+1,4,"Phase, physiology (people shared between training and test)",svr,493.824,31
+1,0,"Phase, physiology (people shared between training and test)",forest,596.0723,31
+1,1,"Phase, physiology (people shared between training and test)",forest,468.0483,31
+1,2,"Phase, physiology (people shared between training and test)",forest,708.4491,31
+1,3,"Phase, physiology (people shared between training and test)",forest,509.9061,31
+1,4,"Phase, physiology (people shared between training and test)",forest,474.7396,31
+1,0,"Phase, physiology (people shared between training and test)",boost,524.1754,31
+1,1,"Phase, physiology (people shared between training and test)",boost,432.6873,31
+1,2,"Phase, physiology (people shared between training and test)",boost,678.4438,31
+1,3,"Phase, physiology (people shared between training and test)",boost,459.5247,31
+1,4,"Phase, physiology (people shared between training and test)",boost,421.2785,31
+2,0,Phase,median,439.4,33
+2,1,Phase,median,631.1,32
+2,2,Phase,median,445.8,30
+2,3,Phase,median,584.4,30
+2,4,Phase,median,500.4,30
+2,0,Phase,ridge,507.3759,33
+2,1,Phase,ridge,657.2541,32
+2,2,Phase,ridge,527.1309,30
+2,3,Phase,ridge,622.0714,30
+2,4,Phase,ridge,482.3577,30
+2,0,Phase,svr,439.8981,33
+2,1,Phase,svr,631.3017,32
+2,2,Phase,svr,446.2006,30
+2,3,Phase,svr,585.002,30
+2,4,Phase,svr,500.4,30
+2,0,Phase,forest,505.2773,33
+2,1,Phase,forest,659.2283,32
+2,2,Phase,forest,525.8912,30
+2,3,Phase,forest,622.2307,30
+2,4,Phase,forest,481.1625,30
+2,0,Phase,boost,440.8999,33
+2,1,Phase,boost,630.8072,32
+2,2,Phase,boost,445.8645,30
+2,3,Phase,boost,584.5004,30
+2,4,Phase,boost,498.9017,30
+2,0,"Phase, physiology",median,513.9253,33
+2,1,"Phase, physiology",median,745.9742,32
+2,2,"Phase, physiology",median,559.9655,30
+2,3,"Phase, physiology",median,583.0519,30
+2,4,"Phase, physiology",median,581.3092,30
+2,0,"Phase, physiology",ridge,535.6365,33
+2,1,"Phase, physiology",ridge,721.2514,32
+2,2,"Phase, physiology",ridge,569.3481,30
+2,3,"Phase, physiology",ridge,620.9319,30
+2,4,"Phase, physiology",ridge,484.7797,30
+2,0,"Phase, physiology",svr,508.5725,33
+2,1,"Phase, physiology",svr,658.8255,32
+2,2,"Phase, physiology",svr,499.8913,30
+2,3,"Phase, physiology",svr,553.9306,30
+2,4,"Phase, physiology",svr,536.7395,30
+2,0,"Phase, physiology",forest,573.3241,33
+2,1,"Phase, physiology",forest,730.2192,32
+2,2,"Phase, physiology",forest,548.5391,30
+2,3,"Phase, physiology",forest,613.4167,30
+2,4,"Phase, physiology",forest,540.8284,30
+2,0,"Phase, physiology",boost,616.3331,33
+2,1,"Phase, physiology",boost,633.9603,32
+2,2,"Phase, physiology",boost,465.3823,30
+2,3,"Phase, physiology",boost,556.2104,30
+2,4,"Phase, physiology",boost,522.9062,30
+2,0,"Phase, answer",median,276.7839,33
+2,1,"Phase, answer",median,378.6989,32
+2,2,"Phase, answer",median,240.4112,30
+2,3,"Phase, answer",median,324.1919,30
+2,4,"Phase, answer",median,274.1113,30
+2,0,"Phase, answer",ridge,297.2507,33
+2,1,"Phase, answer",ridge,377.5268,32
+2,2,"Phase, answer",ridge,259.4703,30
+2,3,"Phase, answer",ridge,309.2012,30
+2,4,"Phase, answer",ridge,261.8921,30
+2,0,"Phase, answer",svr,289.2803,33
+2,1,"Phase, answer",svr,399.7058,32
+2,2,"Phase, answer",svr,253.7466,30
+2,3,"Phase, answer",svr,331.6384,30
+2,4,"Phase, answer",svr,290.4957,30
+2,0,"Phase, answer",forest,311.0059,33
+2,1,"Phase, answer",forest,374.4851,32
+2,2,"Phase, answer",forest,316.7495,30
+2,3,"Phase, answer",forest,277.2425,30
+2,4,"Phase, answer",forest,283.867,30
+2,0,"Phase, answer",boost,289.2805,33
+2,1,"Phase, answer",boost,369.1772,32
+2,2,"Phase, answer",boost,303.4421,30
+2,3,"Phase, answer",boost,287.5325,30
+2,4,"Phase, answer",boost,301.3907,30
+2,0,"Phase, answer, physiology",median,295.2302,33
+2,1,"Phase, answer, physiology",median,403.9824,32
+2,2,"Phase, answer, physiology",median,249.62,30
+2,3,"Phase, answer, physiology",median,327.4903,30
+2,4,"Phase, answer, physiology",median,301.4326,30
+2,0,"Phase, answer, physiology",ridge,289.6254,33
+2,1,"Phase, answer, physiology",ridge,387.2967,32
+2,2,"Phase, answer, physiology",ridge,325.8745,30
+2,3,"Phase, answer, physiology",ridge,313.1683,30
+2,4,"Phase, answer, physiology",ridge,289.7625,30
+2,0,"Phase, answer, physiology",svr,242.9488,33
+2,1,"Phase, answer, physiology",svr,471.4598,32
+2,2,"Phase, answer, physiology",svr,345.0334,30
+2,3,"Phase, answer, physiology",svr,373.1438,30
+2,4,"Phase, answer, physiology",svr,356.5315,30
+2,0,"Phase, answer, physiology",forest,298.7031,33
+2,1,"Phase, answer, physiology",forest,377.5,32
+2,2,"Phase, answer, physiology",forest,307.6122,30
+2,3,"Phase, answer, physiology",forest,302.6325,30
+2,4,"Phase, answer, physiology",forest,283.3547,30
+2,0,"Phase, answer, physiology",boost,280.1218,33
+2,1,"Phase, answer, physiology",boost,362.0694,32
+2,2,"Phase, answer, physiology",boost,312.6882,30
+2,3,"Phase, answer, physiology",boost,299.8243,30
+2,4,"Phase, answer, physiology",boost,301.0832,30
+2,0,"Phase, physiology (people shared between training and test)",median,533.358,31
+2,1,"Phase, physiology (people shared between training and test)",median,447.6452,31
+2,2,"Phase, physiology (people shared between training and test)",median,522.5739,31
+2,3,"Phase, physiology (people shared between training and test)",median,633.7929,31
+2,4,"Phase, physiology (people shared between training and test)",median,569.8654,31
+2,0,"Phase, physiology (people shared between training and test)",ridge,510.1721,31
+2,1,"Phase, physiology (people shared between training and test)",ridge,522.2156,31
+2,2,"Phase, physiology (people shared between training and test)",ridge,550.269,31
+2,3,"Phase, physiology (people shared between training and test)",ridge,684.8491,31
+2,4,"Phase, physiology (people shared between training and test)",ridge,597.6003,31
+2,0,"Phase, physiology (people shared between training and test)",svr,510.5671,31
+2,1,"Phase, physiology (people shared between training and test)",svr,405.3886,31
+2,2,"Phase, physiology (people shared between training and test)",svr,472.6884,31
+2,3,"Phase, physiology (people shared between training and test)",svr,665.1583,31
+2,4,"Phase, physiology (people shared between training and test)",svr,518.7054,31
+2,0,"Phase, physiology (people shared between training and test)",forest,483.5077,31
+2,1,"Phase, physiology (people shared between training and test)",forest,508.9784,31
+2,2,"Phase, physiology (people shared between training and test)",forest,557.5624,31
+2,3,"Phase, physiology (people shared between training and test)",forest,619.922,31
+2,4,"Phase, physiology (people shared between training and test)",forest,607.1521,31
+2,0,"Phase, physiology (people shared between training and test)",boost,505.056,31
+2,1,"Phase, physiology (people shared between training and test)",boost,476.7976,31
+2,2,"Phase, physiology (people shared between training and test)",boost,480.9707,31
+2,3,"Phase, physiology (people shared between training and test)",boost,593.357,31
+2,4,"Phase, physiology (people shared between training and test)",boost,497.5305,31
+3,0,Phase,median,583.9,33
+3,1,Phase,median,432.7,33
+3,2,Phase,median,532.9,29
+3,3,Phase,median,549.7,30
+3,4,Phase,median,500.5,30
+3,0,Phase,ridge,563.4426,33
+3,1,Phase,ridge,530.5175,33
+3,2,Phase,ridge,526.6236,29
+3,3,Phase,ridge,626.536,30
+3,4,Phase,ridge,548.7934,30
+3,0,Phase,svr,585.2618,33
+3,1,Phase,svr,433.4022,33
+3,2,Phase,svr,518.6994,29
+3,3,Phase,svr,558.0976,30
+3,4,Phase,svr,500.5013,30
+3,0,Phase,forest,562.8403,33
+3,1,Phase,forest,526.6042,33
+3,2,Phase,forest,526.5998,29
+3,3,Phase,forest,628.2532,30
+3,4,Phase,forest,552.3045,30
+3,0,Phase,boost,584.7508,33
+3,1,Phase,boost,432.8508,33
+3,2,Phase,boost,522.5488,29
+3,3,Phase,boost,559.0987,30
+3,4,Phase,boost,500.5,30
+3,0,"Phase, physiology",median,661.9794,33
+3,1,"Phase, physiology",median,452.9883,33
+3,2,"Phase, physiology",median,618.5779,29
+3,3,"Phase, physiology",median,700.3462,30
+3,4,"Phase, physiology",median,551.6622,30
+3,0,"Phase, physiology",ridge,577.8656,33
+3,1,"Phase, physiology",ridge,510.6509,33
+3,2,"Phase, physiology",ridge,581.414,29
+3,3,"Phase, physiology",ridge,761.1485,30
+3,4,"Phase, physiology",ridge,554.1415,30
+3,0,"Phase, physiology",svr,610.4933,33
+3,1,"Phase, physiology",svr,425.6781,33
+3,2,"Phase, physiology",svr,570.0499,29
+3,3,"Phase, physiology",svr,588.4268,30
+3,4,"Phase, physiology",svr,555.9042,30
+3,0,"Phase, physiology",forest,499.3698,33
+3,1,"Phase, physiology",forest,612.1207,33
+3,2,"Phase, physiology",forest,574.3261,29
+3,3,"Phase, physiology",forest,861.2476,30
+3,4,"Phase, physiology",forest,622.5005,30
+3,0,"Phase, physiology",boost,600.5952,33
+3,1,"Phase, physiology",boost,532.2703,33
+3,2,"Phase, physiology",boost,515.1623,29
+3,3,"Phase, physiology",boost,732.9397,30
+3,4,"Phase, physiology",boost,664.3233,30
+3,0,"Phase, answer",median,262.2004,33
+3,1,"Phase, answer",median,266.5461,33
+3,2,"Phase, answer",median,356.764,29
+3,3,"Phase, answer",median,256.7385,30
+3,4,"Phase, answer",median,295.6246,30
+3,0,"Phase, answer",ridge,267.592,33
+3,1,"Phase, answer",ridge,266.6646,33
+3,2,"Phase, answer",ridge,372.4277,29
+3,3,"Phase, answer",ridge,287.8398,30
+3,4,"Phase, answer",ridge,285.8272,30
+3,0,"Phase, answer",svr,297.0999,33
+3,1,"Phase, answer",svr,266.5551,33
+3,2,"Phase, answer",svr,377.7258,29
+3,3,"Phase, answer",svr,271.7785,30
+3,4,"Phase, answer",svr,299.0252,30
+3,0,"Phase, answer",forest,274.8244,33
+3,1,"Phase, answer",forest,283.5865,33
+3,2,"Phase, answer",forest,357.3197,29
+3,3,"Phase, answer",forest,292.1512,30
+3,4,"Phase, answer",forest,283.4642,30
+3,0,"Phase, answer",boost,302.8606,33
+3,1,"Phase, answer",boost,288.6974,33
+3,2,"Phase, answer",boost,357.6639,29
+3,3,"Phase, answer",boost,241.5044,30
+3,4,"Phase, answer",boost,248.9968,30
+3,0,"Phase, answer, physiology",median,303.881,33
+3,1,"Phase, answer, physiology",median,287.5371,33
+3,2,"Phase, answer, physiology",median,371.1253,29
+3,3,"Phase, answer, physiology",median,265.8428,30
+3,4,"Phase, answer, physiology",median,290.5814,30
+3,0,"Phase, answer, physiology",ridge,280.9392,33
+3,1,"Phase, answer, physiology",ridge,267.5864,33
+3,2,"Phase, answer, physiology",ridge,397.7152,29
+3,3,"Phase, answer, physiology",ridge,300.4395,30
+3,4,"Phase, answer, physiology",ridge,300.7988,30
+3,0,"Phase, answer, physiology",svr,337.3539,33
+3,1,"Phase, answer, physiology",svr,293.9281,33
+3,2,"Phase, answer, physiology",svr,418.7885,29
+3,3,"Phase, answer, physiology",svr,347.9522,30
+3,4,"Phase, answer, physiology",svr,343.7147,30
+3,0,"Phase, answer, physiology",forest,266.2374,33
+3,1,"Phase, answer, physiology",forest,268.7496,33
+3,2,"Phase, answer, physiology",forest,368.8357,29
+3,3,"Phase, answer, physiology",forest,277.3075,30
+3,4,"Phase, answer, physiology",forest,299.9432,30
+3,0,"Phase, answer, physiology",boost,324.2415,33
+3,1,"Phase, answer, physiology",boost,251.7468,33
+3,2,"Phase, answer, physiology",boost,383.7343,29
+3,3,"Phase, answer, physiology",boost,316.4774,30
+3,4,"Phase, answer, physiology",boost,279.4717,30
+3,0,"Phase, physiology (people shared between training and test)",median,585.1305,31
+3,1,"Phase, physiology (people shared between training and test)",median,522.4229,31
+3,2,"Phase, physiology (people shared between training and test)",median,524.4386,31
+3,3,"Phase, physiology (people shared between training and test)",median,534.3855,31
+3,4,"Phase, physiology (people shared between training and test)",median,589.9114,31
+3,0,"Phase, physiology (people shared between training and test)",ridge,564.9495,31
+3,1,"Phase, physiology (people shared between training and test)",ridge,551.0595,31
+3,2,"Phase, physiology (people shared between training and test)",ridge,564.5922,31
+3,3,"Phase, physiology (people shared between training and test)",ridge,553.0402,31
+3,4,"Phase, physiology (people shared between training and test)",ridge,592.8223,31
+3,0,"Phase, physiology (people shared between training and test)",svr,563.8426,31
+3,1,"Phase, physiology (people shared between training and test)",svr,446.1686,31
+3,2,"Phase, physiology (people shared between training and test)",svr,463.6537,31
+3,3,"Phase, physiology (people shared between training and test)",svr,525.6139,31
+3,4,"Phase, physiology (people shared between training and test)",svr,589.6428,31
+3,0,"Phase, physiology (people shared between training and test)",forest,553.1991,31
+3,1,"Phase, physiology (people shared between training and test)",forest,528.025,31
+3,2,"Phase, physiology (people shared between training and test)",forest,627.6655,31
+3,3,"Phase, physiology (people shared between training and test)",forest,489.46,31
+3,4,"Phase, physiology (people shared between training and test)",forest,561.9165,31
+3,0,"Phase, physiology (people shared between training and test)",boost,519.5397,31
+3,1,"Phase, physiology (people shared between training and test)",boost,474.9922,31
+3,2,"Phase, physiology (people shared between training and test)",boost,519.5006,31
+3,3,"Phase, physiology (people shared between training and test)",boost,471.5537,31
+3,4,"Phase, physiology (people shared between training and test)",boost,504.2606,31
+4,0,Phase,median,521.9,32
+4,1,Phase,median,599.5,33
+4,2,Phase,median,451.5,30
+4,3,Phase,median,504.2,30
+4,4,Phase,median,587.1,30
+4,0,Phase,ridge,593.7147,32
+4,1,Phase,ridge,499.16,33
+4,2,Phase,ridge,597.2048,30
+4,3,Phase,ridge,557.8259,30
+4,4,Phase,ridge,579.3,30
+4,0,Phase,svr,522.3026,32
+4,1,Phase,svr,606.3651,33
+4,2,Phase,svr,452.0989,30
+4,3,Phase,svr,504.0016,30
+4,4,Phase,svr,585.4995,30
+4,0,Phase,forest,594.0506,32
+4,1,Phase,forest,499.3138,33
+4,2,Phase,forest,600.081,30
+4,3,Phase,forest,556.8711,30
+4,4,Phase,forest,579.3,30
+4,0,Phase,boost,521.8997,32
+4,1,Phase,boost,601.6012,33
+4,2,Phase,boost,451.8997,30
+4,3,Phase,boost,503.7995,30
+4,4,Phase,boost,586.2996,30
+4,0,"Phase, physiology",median,575.8009,32
+4,1,"Phase, physiology",median,635.347,33
+4,2,"Phase, physiology",median,533.8393,30
+4,3,"Phase, physiology",median,613.3356,30
+4,4,"Phase, physiology",median,683.1224,30
+4,0,"Phase, physiology",ridge,579.5585,32
+4,1,"Phase, physiology",ridge,512.5001,33
+4,2,"Phase, physiology",ridge,663.5305,30
+4,3,"Phase, physiology",ridge,625.0488,30
+4,4,"Phase, physiology",ridge,650.7226,30
+4,0,"Phase, physiology",svr,507.4338,32
+4,1,"Phase, physiology",svr,632.6123,33
+4,2,"Phase, physiology",svr,447.6713,30
+4,3,"Phase, physiology",svr,549.2261,30
+4,4,"Phase, physiology",svr,687.4965,30
+4,0,"Phase, physiology",forest,606.9477,32
+4,1,"Phase, physiology",forest,543.7574,33
+4,2,"Phase, physiology",forest,679.9085,30
+4,3,"Phase, physiology",forest,646.7838,30
+4,4,"Phase, physiology",forest,643.1168,30
+4,0,"Phase, physiology",boost,601.5561,32
+4,1,"Phase, physiology",boost,488.8592,33
+4,2,"Phase, physiology",boost,526.4636,30
+4,3,"Phase, physiology",boost,649.036,30
+4,4,"Phase, physiology",boost,605.7041,30
+4,0,"Phase, answer",median,396.0514,32
+4,1,"Phase, answer",median,353.0304,33
+4,2,"Phase, answer",median,191.9006,30
+4,3,"Phase, answer",median,329.5985,30
+4,4,"Phase, answer",median,285.2913,30
+4,0,"Phase, answer",ridge,400.4564,32
+4,1,"Phase, answer",ridge,319.1652,33
+4,2,"Phase, answer",ridge,245.2676,30
+4,3,"Phase, answer",ridge,295.7271,30
+4,4,"Phase, answer",ridge,269.6531,30
+4,0,"Phase, answer",svr,386.1527,32
+4,1,"Phase, answer",svr,360.1736,33
+4,2,"Phase, answer",svr,217.8489,30
+4,3,"Phase, answer",svr,335.2459,30
+4,4,"Phase, answer",svr,246.2783,30
+4,0,"Phase, answer",forest,372.4552,32
+4,1,"Phase, answer",forest,405.5269,33
+4,2,"Phase, answer",forest,213.5698,30
+4,3,"Phase, answer",forest,325.7258,30
+4,4,"Phase, answer",forest,256.9151,30
+4,0,"Phase, answer",boost,355.6608,32
+4,1,"Phase, answer",boost,404.018,33
+4,2,"Phase, answer",boost,205.3499,30
+4,3,"Phase, answer",boost,327.8641,30
+4,4,"Phase, answer",boost,253.4842,30
+4,0,"Phase, answer, physiology",median,396.7516,32
+4,1,"Phase, answer, physiology",median,360.8757,33
+4,2,"Phase, answer, physiology",median,206.6992,30
+4,3,"Phase, answer, physiology",median,345.8767,30
+4,4,"Phase, answer, physiology",median,297.8181,30
+4,0,"Phase, answer, physiology",ridge,395.8991,32
+4,1,"Phase, answer, physiology",ridge,332.0631,33
+4,2,"Phase, answer, physiology",ridge,258.6836,30
+4,3,"Phase, answer, physiology",ridge,315.4741,30
+4,4,"Phase, answer, physiology",ridge,300.0808,30
+4,0,"Phase, answer, physiology",svr,398.631,32
+4,1,"Phase, answer, physiology",svr,376.1393,33
+4,2,"Phase, answer, physiology",svr,310.4762,30
+4,3,"Phase, answer, physiology",svr,390.4273,30
+4,4,"Phase, answer, physiology",svr,325.6878,30
+4,0,"Phase, answer, physiology",forest,392.3906,32
+4,1,"Phase, answer, physiology",forest,362.884,33
+4,2,"Phase, answer, physiology",forest,231.9248,30
+4,3,"Phase, answer, physiology",forest,322.9115,30
+4,4,"Phase, answer, physiology",forest,290.4886,30
+4,0,"Phase, answer, physiology",boost,369.1891,32
+4,1,"Phase, answer, physiology",boost,380.5165,33
+4,2,"Phase, answer, physiology",boost,247.4606,30
+4,3,"Phase, answer, physiology",boost,342.9622,30
+4,4,"Phase, answer, physiology",boost,261.9673,30
+4,0,"Phase, physiology (people shared between training and test)",median,483.8695,31
+4,1,"Phase, physiology (people shared between training and test)",median,588.2378,31
+4,2,"Phase, physiology (people shared between training and test)",median,628.6758,31
+4,3,"Phase, physiology (people shared between training and test)",median,505.0302,31
+4,4,"Phase, physiology (people shared between training and test)",median,575.6449,31
+4,0,"Phase, physiology (people shared between training and test)",ridge,469.0481,31
+4,1,"Phase, physiology (people shared between training and test)",ridge,585.9981,31
+4,2,"Phase, physiology (people shared between training and test)",ridge,631.7362,31
+4,3,"Phase, physiology (people shared between training and test)",ridge,545.2101,31
+4,4,"Phase, physiology (people shared between training and test)",ridge,637.1336,31
+4,0,"Phase, physiology (people shared between training and test)",svr,456.5213,31
+4,1,"Phase, physiology (people shared between training and test)",svr,538.6803,31
+4,2,"Phase, physiology (people shared between training and test)",svr,564.6173,31
+4,3,"Phase, physiology (people shared between training and test)",svr,521.2178,31
+4,4,"Phase, physiology (people shared between training and test)",svr,472.9397,31
+4,0,"Phase, physiology (people shared between training and test)",forest,441.0862,31
+4,1,"Phase, physiology (people shared between training and test)",forest,555.4994,31
+4,2,"Phase, physiology (people shared between training and test)",forest,594.1311,31
+4,3,"Phase, physiology (people shared between training and test)",forest,593.385,31
+4,4,"Phase, physiology (people shared between training and test)",forest,683.7165,31
+4,0,"Phase, physiology (people shared between training and test)",boost,442.3241,31
+4,1,"Phase, physiology (people shared between training and test)",boost,466.5284,31
+4,2,"Phase, physiology (people shared between training and test)",boost,584.5582,31
+4,3,"Phase, physiology (people shared between training and test)",boost,514.671,31
+4,4,"Phase, physiology (people shared between training and test)",boost,517.4307,31
+5,0,Phase,median,561.9,33
+5,1,Phase,median,613.8,32
+5,2,Phase,median,513.0,30
+5,3,Phase,median,564.8,30
+5,4,Phase,median,428.3,30
+5,0,Phase,ridge,679.5308,33
+5,1,Phase,ridge,559.7308,32
+5,2,Phase,ridge,447.5749,30
+5,3,Phase,ridge,644.423,30
+5,4,Phase,ridge,492.6938,30
+5,0,Phase,svr,555.3855,33
+5,1,Phase,svr,618.4776,32
+5,2,Phase,svr,512.1994,30
+5,3,Phase,svr,564.7992,30
+5,4,Phase,svr,427.3033,30
+5,0,Phase,forest,673.5473,33
+5,1,Phase,forest,559.4794,32
+5,2,Phase,forest,448.7847,30
+5,3,Phase,forest,641.8917,30
+5,4,Phase,forest,495.9159,30
+5,0,Phase,boost,562.6491,33
+5,1,Phase,boost,613.8072,32
+5,2,Phase,boost,510.8002,30
+5,3,Phase,boost,568.1166,30
+5,4,Phase,boost,427.4997,30
+5,0,"Phase, physiology",median,546.4913,33
+5,1,"Phase, physiology",median,638.1384,32
+5,2,"Phase, physiology",median,487.4493,30
+5,3,"Phase, physiology",median,684.3095,30
+5,4,"Phase, physiology",median,497.3725,30
+5,0,"Phase, physiology",ridge,663.707,33
+5,1,"Phase, physiology",ridge,555.3699,32
+5,2,"Phase, physiology",ridge,458.9198,30
+5,3,"Phase, physiology",ridge,743.531,30
+5,4,"Phase, physiology",ridge,533.7949,30
+5,0,"Phase, physiology",svr,532.4148,33
+5,1,"Phase, physiology",svr,594.2537,32
+5,2,"Phase, physiology",svr,563.674,30
+5,3,"Phase, physiology",svr,545.3235,30
+5,4,"Phase, physiology",svr,425.6428,30
+5,0,"Phase, physiology",forest,681.6208,33
+5,1,"Phase, physiology",forest,540.5164,32
+5,2,"Phase, physiology",forest,487.2058,30
+5,3,"Phase, physiology",forest,705.0937,30
+5,4,"Phase, physiology",forest,516.7753,30
+5,0,"Phase, physiology",boost,573.9875,33
+5,1,"Phase, physiology",boost,611.1033,32
+5,2,"Phase, physiology",boost,511.5751,30
+5,3,"Phase, physiology",boost,607.0548,30
+5,4,"Phase, physiology",boost,512.4292,30
+5,0,"Phase, answer",median,224.5522,33
+5,1,"Phase, answer",median,416.9998,32
+5,2,"Phase, answer",median,364.7733,30
+5,3,"Phase, answer",median,261.8811,30
+5,4,"Phase, answer",median,275.0597,30
+5,0,"Phase, answer",ridge,269.8743,33
+5,1,"Phase, answer",ridge,383.0987,32
+5,2,"Phase, answer",ridge,323.8139,30
+5,3,"Phase, answer",ridge,282.3923,30
+5,4,"Phase, answer",ridge,279.1513,30
+5,0,"Phase, answer",svr,267.2161,33
+5,1,"Phase, answer",svr,419.8476,32
+5,2,"Phase, answer",svr,313.4397,30
+5,3,"Phase, answer",svr,263.7179,30
+5,4,"Phase, answer",svr,269.2942,30
+5,0,"Phase, answer",forest,234.9361,33
+5,1,"Phase, answer",forest,414.3634,32
+5,2,"Phase, answer",forest,347.0499,30
+5,3,"Phase, answer",forest,240.3212,30
+5,4,"Phase, answer",forest,281.3812,30
+5,0,"Phase, answer",boost,244.0813,33
+5,1,"Phase, answer",boost,447.2361,32
+5,2,"Phase, answer",boost,287.6698,30
+5,3,"Phase, answer",boost,246.0215,30
+5,4,"Phase, answer",boost,268.8654,30
+5,0,"Phase, answer, physiology",median,218.6395,33
+5,1,"Phase, answer, physiology",median,412.1509,32
+5,2,"Phase, answer, physiology",median,372.9289,30
+5,3,"Phase, answer, physiology",median,302.7385,30
+5,4,"Phase, answer, physiology",median,287.6206,30
+5,0,"Phase, answer, physiology",ridge,279.2819,33
+5,1,"Phase, answer, physiology",ridge,390.2971,32
+5,2,"Phase, answer, physiology",ridge,327.3671,30
+5,3,"Phase, answer, physiology",ridge,289.7618,30
+5,4,"Phase, answer, physiology",ridge,308.483,30
+5,0,"Phase, answer, physiology",svr,344.04,33
+5,1,"Phase, answer, physiology",svr,467.5492,32
+5,2,"Phase, answer, physiology",svr,327.2837,30
+5,3,"Phase, answer, physiology",svr,361.2809,30
+5,4,"Phase, answer, physiology",svr,265.1335,30
+5,0,"Phase, answer, physiology",forest,273.8072,33
+5,1,"Phase, answer, physiology",forest,432.7307,32
+5,2,"Phase, answer, physiology",forest,305.9796,30
+5,3,"Phase, answer, physiology",forest,229.4561,30
+5,4,"Phase, answer, physiology",forest,304.6701,30
+5,0,"Phase, answer, physiology",boost,278.4363,33
+5,1,"Phase, answer, physiology",boost,415.1296,32
+5,2,"Phase, answer, physiology",boost,305.874,30
+5,3,"Phase, answer, physiology",boost,247.3618,30
+5,4,"Phase, answer, physiology",boost,301.6621,30
+5,0,"Phase, physiology (people shared between training and test)",median,558.5,31
+5,1,"Phase, physiology (people shared between training and test)",median,633.9335,31
+5,2,"Phase, physiology (people shared between training and test)",median,402.042,31
+5,3,"Phase, physiology (people shared between training and test)",median,492.4755,31
+5,4,"Phase, physiology (people shared between training and test)",median,641.881,31
+5,0,"Phase, physiology (people shared between training and test)",ridge,594.0669,31
+5,1,"Phase, physiology (people shared between training and test)",ridge,654.2748,31
+5,2,"Phase, physiology (people shared between training and test)",ridge,445.8561,31
+5,3,"Phase, physiology (people shared between training and test)",ridge,477.2772,31
+5,4,"Phase, physiology (people shared between training and test)",ridge,668.7642,31
+5,0,"Phase, physiology (people shared between training and test)",svr,544.6885,31
+5,1,"Phase, physiology (people shared between training and test)",svr,571.3341,31
+5,2,"Phase, physiology (people shared between training and test)",svr,374.9847,31
+5,3,"Phase, physiology (people shared between training and test)",svr,479.8149,31
+5,4,"Phase, physiology (people shared between training and test)",svr,590.7172,31
+5,0,"Phase, physiology (people shared between training and test)",forest,503.4016,31
+5,1,"Phase, physiology (people shared between training and test)",forest,662.8178,31
+5,2,"Phase, physiology (people shared between training and test)",forest,437.8341,31
+5,3,"Phase, physiology (people shared between training and test)",forest,471.502,31
+5,4,"Phase, physiology (people shared between training and test)",forest,658.4045,31
+5,0,"Phase, physiology (people shared between training and test)",boost,499.4086,31
+5,1,"Phase, physiology (people shared between training and test)",boost,560.1868,31
+5,2,"Phase, physiology (people shared between training and test)",boost,362.8617,31
+5,3,"Phase, physiology (people shared between training and test)",boost,438.323,31
+5,4,"Phase, physiology (people shared between training and test)",boost,548.7002,31
+6,0,Phase,median,771.7,33
+6,1,Phase,median,329.8,33
+6,2,Phase,median,618.1,30
+6,3,Phase,median,364.9,29
+6,4,Phase,median,582.2,30
+6,0,Phase,ridge,780.1767,33
+6,1,Phase,ridge,562.9616,33
+6,2,Phase,ridge,578.3165,30
+6,3,Phase,ridge,367.9186,29
+6,4,Phase,ridge,593.1495,30
+6,0,Phase,svr,772.8119,33
+6,1,Phase,svr,322.9988,33
+6,2,Phase,svr,618.1005,30
+6,3,Phase,svr,362.0992,29
+6,4,Phase,svr,581.9991,30
+6,0,Phase,forest,778.2073,33
+6,1,Phase,forest,563.9604,33
+6,2,Phase,forest,576.2958,30
+6,3,Phase,forest,369.6094,29
+6,4,Phase,forest,594.8729,30
+6,0,Phase,boost,771.7008,33
+6,1,Phase,boost,326.3,33
+6,2,Phase,boost,618.1194,30
+6,3,Phase,boost,362.2641,29
+6,4,Phase,boost,582.1999,30
+6,0,"Phase, physiology",median,811.1219,33
+6,1,"Phase, physiology",median,486.6471,33
+6,2,"Phase, physiology",median,604.4825,30
+6,3,"Phase, physiology",median,407.738,29
+6,4,"Phase, physiology",median,605.4011,30
+6,0,"Phase, physiology",ridge,798.8974,33
+6,1,"Phase, physiology",ridge,691.2498,33
+6,2,"Phase, physiology",ridge,597.7588,30
+6,3,"Phase, physiology",ridge,360.5795,29
+6,4,"Phase, physiology",ridge,600.2558,30
+6,0,"Phase, physiology",svr,757.1271,33
+6,1,"Phase, physiology",svr,371.5945,33
+6,2,"Phase, physiology",svr,550.056,30
+6,3,"Phase, physiology",svr,434.2954,29
+6,4,"Phase, physiology",svr,580.1339,30
+6,0,"Phase, physiology",forest,795.4708,33
+6,1,"Phase, physiology",forest,622.0229,33
+6,2,"Phase, physiology",forest,619.0314,30
+6,3,"Phase, physiology",forest,407.6556,29
+6,4,"Phase, physiology",forest,740.7432,30
+6,0,"Phase, physiology",boost,744.1515,33
+6,1,"Phase, physiology",boost,561.3789,33
+6,2,"Phase, physiology",boost,611.7692,30
+6,3,"Phase, physiology",boost,417.2168,29
+6,4,"Phase, physiology",boost,696.2305,30
+6,0,"Phase, answer",median,436.3462,33
+6,1,"Phase, answer",median,189.8987,33
+6,2,"Phase, answer",median,291.5986,30
+6,3,"Phase, answer",median,330.3178,29
+6,4,"Phase, answer",median,235.6634,30
+6,0,"Phase, answer",ridge,428.781,33
+6,1,"Phase, answer",ridge,233.4446,33
+6,2,"Phase, answer",ridge,299.79,30
+6,3,"Phase, answer",ridge,327.7597,29
+6,4,"Phase, answer",ridge,253.9407,30
+6,0,"Phase, answer",svr,489.458,33
+6,1,"Phase, answer",svr,184.2288,33
+6,2,"Phase, answer",svr,312.3446,30
+6,3,"Phase, answer",svr,333.6559,29
+6,4,"Phase, answer",svr,234.5401,30
+6,0,"Phase, answer",forest,383.5916,33
+6,1,"Phase, answer",forest,282.6155,33
+6,2,"Phase, answer",forest,335.8161,30
+6,3,"Phase, answer",forest,331.509,29
+6,4,"Phase, answer",forest,239.7346,30
+6,0,"Phase, answer",boost,406.9875,33
+6,1,"Phase, answer",boost,208.3749,33
+6,2,"Phase, answer",boost,367.8269,30
+6,3,"Phase, answer",boost,358.8131,29
+6,4,"Phase, answer",boost,192.5787,30
+6,0,"Phase, answer, physiology",median,437.197,33
+6,1,"Phase, answer, physiology",median,208.344,33
+6,2,"Phase, answer, physiology",median,299.7441,30
+6,3,"Phase, answer, physiology",median,328.9198,29
+6,4,"Phase, answer, physiology",median,240.5893,30
+6,0,"Phase, answer, physiology",ridge,432.0001,33
+6,1,"Phase, answer, physiology",ridge,263.8397,33
+6,2,"Phase, answer, physiology",ridge,297.2576,30
+6,3,"Phase, answer, physiology",ridge,345.6271,29
+6,4,"Phase, answer, physiology",ridge,257.0481,30
+6,0,"Phase, answer, physiology",svr,539.0571,33
+6,1,"Phase, answer, physiology",svr,203.2831,33
+6,2,"Phase, answer, physiology",svr,341.6262,30
+6,3,"Phase, answer, physiology",svr,380.3388,29
+6,4,"Phase, answer, physiology",svr,306.4023,30
+6,0,"Phase, answer, physiology",forest,397.9151,33
+6,1,"Phase, answer, physiology",forest,293.0032,33
+6,2,"Phase, answer, physiology",forest,310.8024,30
+6,3,"Phase, answer, physiology",forest,368.7242,29
+6,4,"Phase, answer, physiology",forest,262.4585,30
+6,0,"Phase, answer, physiology",boost,455.3637,33
+6,1,"Phase, answer, physiology",boost,304.3965,33
+6,2,"Phase, answer, physiology",boost,293.8576,30
+6,3,"Phase, answer, physiology",boost,394.6102,29
+6,4,"Phase, answer, physiology",boost,215.7765,30
+6,0,"Phase, physiology (people shared between training and test)",median,423.1201,31
+6,1,"Phase, physiology (people shared between training and test)",median,635.1673,31
+6,2,"Phase, physiology (people shared between training and test)",median,506.7598,31
+6,3,"Phase, physiology (people shared between training and test)",median,679.8468,31
+6,4,"Phase, physiology (people shared between training and test)",median,498.9994,31
+6,0,"Phase, physiology (people shared between training and test)",ridge,470.2589,31
+6,1,"Phase, physiology (people shared between training and test)",ridge,642.1374,31
+6,2,"Phase, physiology (people shared between training and test)",ridge,511.4273,31
+6,3,"Phase, physiology (people shared between training and test)",ridge,671.4518,31
+6,4,"Phase, physiology (people shared between training and test)",ridge,535.6944,31
+6,0,"Phase, physiology (people shared between training and test)",svr,416.5629,31
+6,1,"Phase, physiology (people shared between training and test)",svr,603.7756,31
+6,2,"Phase, physiology (people shared between training and test)",svr,445.7714,31
+6,3,"Phase, physiology (people shared between training and test)",svr,643.0669,31
+6,4,"Phase, physiology (people shared between training and test)",svr,455.5478,31
+6,0,"Phase, physiology (people shared between training and test)",forest,470.4043,31
+6,1,"Phase, physiology (people shared between training and test)",forest,634.6568,31
+6,2,"Phase, physiology (people shared between training and test)",forest,513.5817,31
+6,3,"Phase, physiology (people shared between training and test)",forest,652.656,31
+6,4,"Phase, physiology (people shared between training and test)",forest,500.8522,31
+6,0,"Phase, physiology (people shared between training and test)",boost,412.9871,31
+6,1,"Phase, physiology (people shared between training and test)",boost,571.8939,31
+6,2,"Phase, physiology (people shared between training and test)",boost,400.0418,31
+6,3,"Phase, physiology (people shared between training and test)",boost,556.2947,31
+6,4,"Phase, physiology (people shared between training and test)",boost,406.875,31
+7,0,Phase,median,533.3,33
+7,1,Phase,median,594.4,33
+7,2,Phase,median,605.8,30
+7,3,Phase,median,417.8,29
+7,4,Phase,median,437.4,30
+7,0,Phase,ridge,498.0495,33
+7,1,Phase,ridge,642.8497,33
+7,2,Phase,ridge,668.4895,30
+7,3,Phase,ridge,468.7923,29
+7,4,Phase,ridge,506.6565,30
+7,0,Phase,svr,533.8018,33
+7,1,Phase,svr,592.6004,33
+7,2,Phase,svr,606.2004,30
+7,3,Phase,svr,414.9979,29
+7,4,Phase,svr,446.4005,30
+7,0,Phase,forest,497.3799,33
+7,1,Phase,forest,643.3272,33
+7,2,Phase,forest,665.2556,30
+7,3,Phase,forest,471.5462,29
+7,4,Phase,forest,507.5531,30
+7,0,Phase,boost,534.1513,33
+7,1,Phase,boost,593.5495,33
+7,2,Phase,boost,605.4346,30
+7,3,Phase,boost,416.1276,29
+7,4,Phase,boost,443.1656,30
+7,0,"Phase, physiology",median,637.1016,33
+7,1,"Phase, physiology",median,683.1107,33
+7,2,"Phase, physiology",median,681.3503,30
+7,3,"Phase, physiology",median,445.8537,29
+7,4,"Phase, physiology",median,541.3035,30
+7,0,"Phase, physiology",ridge,542.1514,33
+7,1,"Phase, physiology",ridge,663.4649,33
+7,2,"Phase, physiology",ridge,661.7006,30
+7,3,"Phase, physiology",ridge,454.5397,29
+7,4,"Phase, physiology",ridge,621.3575,30
+7,0,"Phase, physiology",svr,554.0917,33
+7,1,"Phase, physiology",svr,563.8856,33
+7,2,"Phase, physiology",svr,615.8734,30
+7,3,"Phase, physiology",svr,424.5485,29
+7,4,"Phase, physiology",svr,485.9755,30
+7,0,"Phase, physiology",forest,580.3853,33
+7,1,"Phase, physiology",forest,641.5467,33
+7,2,"Phase, physiology",forest,611.2042,30
+7,3,"Phase, physiology",forest,516.1569,29
+7,4,"Phase, physiology",forest,537.6165,30
+7,0,"Phase, physiology",boost,550.0015,33
+7,1,"Phase, physiology",boost,603.9163,33
+7,2,"Phase, physiology",boost,628.58,30
+7,3,"Phase, physiology",boost,467.4802,29
+7,4,"Phase, physiology",boost,515.9278,30
+7,0,"Phase, answer",median,261.4111,33
+7,1,"Phase, answer",median,350.245,33
+7,2,"Phase, answer",median,315.9597,30
+7,3,"Phase, answer",median,314.9342,29
+7,4,"Phase, answer",median,284.3696,30
+7,0,"Phase, answer",ridge,259.7025,33
+7,1,"Phase, answer",ridge,377.8894,33
+7,2,"Phase, answer",ridge,286.1162,30
+7,3,"Phase, answer",ridge,313.0764,29
+7,4,"Phase, answer",ridge,286.1561,30
+7,0,"Phase, answer",svr,261.8207,33
+7,1,"Phase, answer",svr,358.3103,33
+7,2,"Phase, answer",svr,316.9541,30
+7,3,"Phase, answer",svr,294.4706,29
+7,4,"Phase, answer",svr,299.7598,30
+7,0,"Phase, answer",forest,301.8977,33
+7,1,"Phase, answer",forest,355.025,33
+7,2,"Phase, answer",forest,310.1389,30
+7,3,"Phase, answer",forest,292.1611,29
+7,4,"Phase, answer",forest,306.6173,30
+7,0,"Phase, answer",boost,322.7834,33
+7,1,"Phase, answer",boost,284.0013,33
+7,2,"Phase, answer",boost,296.9192,30
+7,3,"Phase, answer",boost,294.7123,29
+7,4,"Phase, answer",boost,337.4397,30
+7,0,"Phase, answer, physiology",median,287.1603,33
+7,1,"Phase, answer, physiology",median,369.5008,33
+7,2,"Phase, answer, physiology",median,322.4318,30
+7,3,"Phase, answer, physiology",median,327.3926,29
+7,4,"Phase, answer, physiology",median,295.9943,30
+7,0,"Phase, answer, physiology",ridge,280.6762,33
+7,1,"Phase, answer, physiology",ridge,380.8511,33
+7,2,"Phase, answer, physiology",ridge,287.9387,30
+7,3,"Phase, answer, physiology",ridge,302.7216,29
+7,4,"Phase, answer, physiology",ridge,340.3446,30
+7,0,"Phase, answer, physiology",svr,303.3914,33
+7,1,"Phase, answer, physiology",svr,372.6464,33
+7,2,"Phase, answer, physiology",svr,398.1274,30
+7,3,"Phase, answer, physiology",svr,309.2664,29
+7,4,"Phase, answer, physiology",svr,390.6285,30
+7,0,"Phase, answer, physiology",forest,292.7369,33
+7,1,"Phase, answer, physiology",forest,360.0265,33
+7,2,"Phase, answer, physiology",forest,323.9604,30
+7,3,"Phase, answer, physiology",forest,327.126,29
+7,4,"Phase, answer, physiology",forest,306.7989,30
+7,0,"Phase, answer, physiology",boost,304.798,33
+7,1,"Phase, answer, physiology",boost,309.0536,33
+7,2,"Phase, answer, physiology",boost,330.7477,30
+7,3,"Phase, answer, physiology",boost,310.101,29
+7,4,"Phase, answer, physiology",boost,361.4844,30
+7,0,"Phase, physiology (people shared between training and test)",median,292.7215,31
+7,1,"Phase, physiology (people shared between training and test)",median,460.6045,31
+7,2,"Phase, physiology (people shared between training and test)",median,730.8324,31
+7,3,"Phase, physiology (people shared between training and test)",median,558.6896,31
+7,4,"Phase, physiology (people shared between training and test)",median,676.2066,31
+7,0,"Phase, physiology (people shared between training and test)",ridge,438.41,31
+7,1,"Phase, physiology (people shared between training and test)",ridge,520.4017,31
+7,2,"Phase, physiology (people shared between training and test)",ridge,763.7999,31
+7,3,"Phase, physiology (people shared between training and test)",ridge,568.4422,31
+7,4,"Phase, physiology (people shared between training and test)",ridge,621.369,31
+7,0,"Phase, physiology (people shared between training and test)",svr,290.2644,31
+7,1,"Phase, physiology (people shared between training and test)",svr,460.4786,31
+7,2,"Phase, physiology (people shared between training and test)",svr,711.7404,31
+7,3,"Phase, physiology (people shared between training and test)",svr,553.5721,31
+7,4,"Phase, physiology (people shared between training and test)",svr,665.5482,31
+7,0,"Phase, physiology (people shared between training and test)",forest,452.7241,31
+7,1,"Phase, physiology (people shared between training and test)",forest,476.4139,31
+7,2,"Phase, physiology (people shared between training and test)",forest,834.9993,31
+7,3,"Phase, physiology (people shared between training and test)",forest,563.0432,31
+7,4,"Phase, physiology (people shared between training and test)",forest,577.4678,31
+7,0,"Phase, physiology (people shared between training and test)",boost,337.2453,31
+7,1,"Phase, physiology (people shared between training and test)",boost,424.3167,31
+7,2,"Phase, physiology (people shared between training and test)",boost,759.9268,31
+7,3,"Phase, physiology (people shared between training and test)",boost,549.491,31
+7,4,"Phase, physiology (people shared between training and test)",boost,506.2231,31
+8,0,Phase,median,535.9,33
+8,1,Phase,median,533.0,33
+8,2,Phase,median,508.4,29
+8,3,Phase,median,472.9,30
+8,4,Phase,median,579.8,30
+8,0,Phase,ridge,548.3537,33
+8,1,Phase,ridge,665.1858,33
+8,2,Phase,ridge,521.0694,29
+8,3,Phase,ridge,490.7261,30
+8,4,Phase,ridge,572.8,30
+8,0,Phase,svr,536.8145,33
+8,1,Phase,svr,531.2343,33
+8,2,Phase,svr,506.9992,29
+8,3,Phase,svr,473.1004,30
+8,4,Phase,svr,578.4008,30
+8,0,Phase,forest,547.4815,33
+8,1,Phase,forest,660.4122,33
+8,2,Phase,forest,521.9621,29
+8,3,Phase,forest,491.186,30
+8,4,Phase,forest,572.8,30
+8,0,Phase,boost,534.4012,33
+8,1,Phase,boost,535.0998,33
+8,2,Phase,boost,507.5997,29
+8,3,Phase,boost,472.5738,30
+8,4,Phase,boost,578.9997,30
+8,0,"Phase, physiology",median,644.0813,33
+8,1,"Phase, physiology",median,559.5592,33
+8,2,"Phase, physiology",median,514.1869,29
+8,3,"Phase, physiology",median,522.3781,30
+8,4,"Phase, physiology",median,606.8582,30
+8,0,"Phase, physiology",ridge,622.41,33
+8,1,"Phase, physiology",ridge,674.2448,33
+8,2,"Phase, physiology",ridge,524.9238,29
+8,3,"Phase, physiology",ridge,534.3743,30
+8,4,"Phase, physiology",ridge,598.3121,30
+8,0,"Phase, physiology",svr,552.9941,33
+8,1,"Phase, physiology",svr,524.36,33
+8,2,"Phase, physiology",svr,463.178,29
+8,3,"Phase, physiology",svr,538.3186,30
+8,4,"Phase, physiology",svr,535.0695,30
+8,0,"Phase, physiology",forest,671.0022,33
+8,1,"Phase, physiology",forest,616.4678,33
+8,2,"Phase, physiology",forest,483.54,29
+8,3,"Phase, physiology",forest,529.737,30
+8,4,"Phase, physiology",forest,599.2529,30
+8,0,"Phase, physiology",boost,681.5745,33
+8,1,"Phase, physiology",boost,566.9082,33
+8,2,"Phase, physiology",boost,463.1889,29
+8,3,"Phase, physiology",boost,607.1193,30
+8,4,"Phase, physiology",boost,584.8647,30
+8,0,"Phase, answer",median,334.5257,33
+8,1,"Phase, answer",median,280.8629,33
+8,2,"Phase, answer",median,332.6064,29
+8,3,"Phase, answer",median,265.7634,30
+8,4,"Phase, answer",median,266.0353,30
+8,0,"Phase, answer",ridge,345.7225,33
+8,1,"Phase, answer",ridge,305.7517,33
+8,2,"Phase, answer",ridge,342.3114,29
+8,3,"Phase, answer",ridge,230.0149,30
+8,4,"Phase, answer",ridge,284.1076,30
+8,0,"Phase, answer",svr,321.2304,33
+8,1,"Phase, answer",svr,288.1473,33
+8,2,"Phase, answer",svr,359.6725,29
+8,3,"Phase, answer",svr,274.8588,30
+8,4,"Phase, answer",svr,281.2257,30
+8,0,"Phase, answer",forest,342.0655,33
+8,1,"Phase, answer",forest,305.8401,33
+8,2,"Phase, answer",forest,323.6194,29
+8,3,"Phase, answer",forest,301.5845,30
+8,4,"Phase, answer",forest,381.9261,30
+8,0,"Phase, answer",boost,298.7564,33
+8,1,"Phase, answer",boost,262.3177,33
+8,2,"Phase, answer",boost,351.0156,29
+8,3,"Phase, answer",boost,255.1533,30
+8,4,"Phase, answer",boost,395.7819,30
+8,0,"Phase, answer, physiology",median,345.3646,33
+8,1,"Phase, answer, physiology",median,273.6823,33
+8,2,"Phase, answer, physiology",median,342.6539,29
+8,3,"Phase, answer, physiology",median,273.8125,30
+8,4,"Phase, answer, physiology",median,289.2805,30
+8,0,"Phase, answer, physiology",ridge,357.4089,33
+8,1,"Phase, answer, physiology",ridge,321.7407,33
+8,2,"Phase, answer, physiology",ridge,341.779,29
+8,3,"Phase, answer, physiology",ridge,275.1215,30
+8,4,"Phase, answer, physiology",ridge,300.023,30
+8,0,"Phase, answer, physiology",svr,345.4696,33
+8,1,"Phase, answer, physiology",svr,369.5864,33
+8,2,"Phase, answer, physiology",svr,360.2678,29
+8,3,"Phase, answer, physiology",svr,360.9624,30
+8,4,"Phase, answer, physiology",svr,308.0378,30
+8,0,"Phase, answer, physiology",forest,329.5807,33
+8,1,"Phase, answer, physiology",forest,324.1836,33
+8,2,"Phase, answer, physiology",forest,325.1538,29
+8,3,"Phase, answer, physiology",forest,255.8199,30
+8,4,"Phase, answer, physiology",forest,392.8216,30
+8,0,"Phase, answer, physiology",boost,357.5907,33
+8,1,"Phase, answer, physiology",boost,299.1972,33
+8,2,"Phase, answer, physiology",boost,357.4485,29
+8,3,"Phase, answer, physiology",boost,242.3506,30
+8,4,"Phase, answer, physiology",boost,409.3231,30
+8,0,"Phase, physiology (people shared between training and test)",median,522.3527,31
+8,1,"Phase, physiology (people shared between training and test)",median,524.852,31
+8,2,"Phase, physiology (people shared between training and test)",median,567.608,31
+8,3,"Phase, physiology (people shared between training and test)",median,671.7477,31
+8,4,"Phase, physiology (people shared between training and test)",median,510.1676,31
+8,0,"Phase, physiology (people shared between training and test)",ridge,532.2591,31
+8,1,"Phase, physiology (people shared between training and test)",ridge,552.7205,31
+8,2,"Phase, physiology (people shared between training and test)",ridge,576.0436,31
+8,3,"Phase, physiology (people shared between training and test)",ridge,627.2762,31
+8,4,"Phase, physiology (people shared between training and test)",ridge,552.317,31
+8,0,"Phase, physiology (people shared between training and test)",svr,463.4042,31
+8,1,"Phase, physiology (people shared between training and test)",svr,494.7181,31
+8,2,"Phase, physiology (people shared between training and test)",svr,528.9036,31
+8,3,"Phase, physiology (people shared between training and test)",svr,653.6414,31
+8,4,"Phase, physiology (people shared between training and test)",svr,469.2866,31
+8,0,"Phase, physiology (people shared between training and test)",forest,491.5108,31
+8,1,"Phase, physiology (people shared between training and test)",forest,562.9147,31
+8,2,"Phase, physiology (people shared between training and test)",forest,591.3582,31
+8,3,"Phase, physiology (people shared between training and test)",forest,654.848,31
+8,4,"Phase, physiology (people shared between training and test)",forest,490.9404,31
+8,0,"Phase, physiology (people shared between training and test)",boost,443.0035,31
+8,1,"Phase, physiology (people shared between training and test)",boost,489.5042,31
+8,2,"Phase, physiology (people shared between training and test)",boost,505.7354,31
+8,3,"Phase, physiology (people shared between training and test)",boost,689.1354,31
+8,4,"Phase, physiology (people shared between training and test)",boost,445.5524,31
+9,0,Phase,median,898.0,33
+9,1,Phase,median,397.1,33
+9,2,Phase,median,619.6,29
+9,3,Phase,median,423.9,30
+9,4,Phase,median,385.5,30
+9,0,Phase,ridge,815.5472,33
+9,1,Phase,ridge,679.9177,33
+9,2,Phase,ridge,596.7577,29
+9,3,Phase,ridge,495.0022,30
+9,4,Phase,ridge,375.4851,30
+9,0,Phase,svr,894.5006,33
+9,1,Phase,svr,456.15,33
+9,2,Phase,svr,605.9988,29
+9,3,Phase,svr,432.2976,30
+9,4,Phase,svr,389.4968,30
+9,0,Phase,forest,818.6,33
+9,1,Phase,forest,680.7982,33
+9,2,Phase,forest,598.8029,29
+9,3,Phase,forest,496.9397,30
+9,4,Phase,forest,374.5391,30
+9,0,Phase,boost,893.501,33
+9,1,Phase,boost,429.5493,33
+9,2,Phase,boost,609.5379,29
+9,3,Phase,boost,429.0681,30
+9,4,Phase,boost,389.3182,30
+9,0,"Phase, physiology",median,909.7542,33
+9,1,"Phase, physiology",median,477.6418,33
+9,2,"Phase, physiology",median,719.965,29
+9,3,"Phase, physiology",median,517.536,30
+9,4,"Phase, physiology",median,427.2544,30
+9,0,"Phase, physiology",ridge,828.8299,33
+9,1,"Phase, physiology",ridge,685.7586,33
+9,2,"Phase, physiology",ridge,672.2884,29
+9,3,"Phase, physiology",ridge,536.0653,30
+9,4,"Phase, physiology",ridge,359.5273,30
+9,0,"Phase, physiology",svr,903.9661,33
+9,1,"Phase, physiology",svr,383.4934,33
+9,2,"Phase, physiology",svr,620.0202,29
+9,3,"Phase, physiology",svr,516.5287,30
+9,4,"Phase, physiology",svr,388.7807,30
+9,0,"Phase, physiology",forest,816.2824,33
+9,1,"Phase, physiology",forest,714.278,33
+9,2,"Phase, physiology",forest,786.8262,29
+9,3,"Phase, physiology",forest,537.9263,30
+9,4,"Phase, physiology",forest,324.7834,30
+9,0,"Phase, physiology",boost,812.8968,33
+9,1,"Phase, physiology",boost,654.1504,33
+9,2,"Phase, physiology",boost,706.2739,29
+9,3,"Phase, physiology",boost,457.4585,30
+9,4,"Phase, physiology",boost,353.9275,30
+9,0,"Phase, answer",median,452.5273,33
+9,1,"Phase, answer",median,173.8489,33
+9,2,"Phase, answer",median,412.8688,29
+9,3,"Phase, answer",median,209.7013,30
+9,4,"Phase, answer",median,254.9139,30
+9,0,"Phase, answer",ridge,426.1586,33
+9,1,"Phase, answer",ridge,246.7835,33
+9,2,"Phase, answer",ridge,412.0421,29
+9,3,"Phase, answer",ridge,232.0403,30
+9,4,"Phase, answer",ridge,217.3994,30
+9,0,"Phase, answer",svr,563.1235,33
+9,1,"Phase, answer",svr,208.0282,33
+9,2,"Phase, answer",svr,435.3678,29
+9,3,"Phase, answer",svr,227.599,30
+9,4,"Phase, answer",svr,252.811,30
+9,0,"Phase, answer",forest,399.3861,33
+9,1,"Phase, answer",forest,216.1954,33
+9,2,"Phase, answer",forest,409.2674,29
+9,3,"Phase, answer",forest,258.7281,30
+9,4,"Phase, answer",forest,299.164,30
+9,0,"Phase, answer",boost,449.6382,33
+9,1,"Phase, answer",boost,200.7505,33
+9,2,"Phase, answer",boost,434.3117,29
+9,3,"Phase, answer",boost,192.7857,30
+9,4,"Phase, answer",boost,319.5045,30
+9,0,"Phase, answer, physiology",median,459.8141,33
+9,1,"Phase, answer, physiology",median,175.1851,33
+9,2,"Phase, answer, physiology",median,409.5324,29
+9,3,"Phase, answer, physiology",median,230.1776,30
+9,4,"Phase, answer, physiology",median,252.8591,30
+9,0,"Phase, answer, physiology",ridge,443.1412,33
+9,1,"Phase, answer, physiology",ridge,231.24,33
+9,2,"Phase, answer, physiology",ridge,430.2664,29
+9,3,"Phase, answer, physiology",ridge,283.3634,30
+9,4,"Phase, answer, physiology",ridge,231.8735,30
+9,0,"Phase, answer, physiology",svr,605.0313,33
+9,1,"Phase, answer, physiology",svr,288.8196,33
+9,2,"Phase, answer, physiology",svr,429.2101,29
+9,3,"Phase, answer, physiology",svr,298.319,30
+9,4,"Phase, answer, physiology",svr,233.7962,30
+9,0,"Phase, answer, physiology",forest,430.9214,33
+9,1,"Phase, answer, physiology",forest,242.2511,33
+9,2,"Phase, answer, physiology",forest,440.5943,29
+9,3,"Phase, answer, physiology",forest,263.688,30
+9,4,"Phase, answer, physiology",forest,279.6999,30
+9,0,"Phase, answer, physiology",boost,507.2508,33
+9,1,"Phase, answer, physiology",boost,272.6497,33
+9,2,"Phase, answer, physiology",boost,499.0664,29
+9,3,"Phase, answer, physiology",boost,207.9457,30
+9,4,"Phase, answer, physiology",boost,273.356,30
+9,0,"Phase, physiology (people shared between training and test)",median,603.2944,31
+9,1,"Phase, physiology (people shared between training and test)",median,523.1867,31
+9,2,"Phase, physiology (people shared between training and test)",median,637.9445,31
+9,3,"Phase, physiology (people shared between training and test)",median,622.4258,31
+9,4,"Phase, physiology (people shared between training and test)",median,401.1481,31
+9,0,"Phase, physiology (people shared between training and test)",ridge,573.6493,31
+9,1,"Phase, physiology (people shared between training and test)",ridge,632.9828,31
+9,2,"Phase, physiology (people shared between training and test)",ridge,581.3128,31
+9,3,"Phase, physiology (people shared between training and test)",ridge,629.9324,31
+9,4,"Phase, physiology (people shared between training and test)",ridge,448.6738,31
+9,0,"Phase, physiology (people shared between training and test)",svr,554.3518,31
+9,1,"Phase, physiology (people shared between training and test)",svr,456.9042,31
+9,2,"Phase, physiology (people shared between training and test)",svr,581.1408,31
+9,3,"Phase, physiology (people shared between training and test)",svr,610.4783,31
+9,4,"Phase, physiology (people shared between training and test)",svr,416.4597,31
+9,0,"Phase, physiology (people shared between training and test)",forest,569.4701,31
+9,1,"Phase, physiology (people shared between training and test)",forest,644.602,31
+9,2,"Phase, physiology (people shared between training and test)",forest,522.6726,31
+9,3,"Phase, physiology (people shared between training and test)",forest,620.43,31
+9,4,"Phase, physiology (people shared between training and test)",forest,426.6412,31
+9,0,"Phase, physiology (people shared between training and test)",boost,529.0718,31
+9,1,"Phase, physiology (people shared between training and test)",boost,481.0596,31
+9,2,"Phase, physiology (people shared between training and test)",boost,488.9841,31
+9,3,"Phase, physiology (people shared between training and test)",boost,626.5896,31
+9,4,"Phase, physiology (people shared between training and test)",boost,355.3969,31
+10,0,Phase,median,600.3,32
+10,1,Phase,median,361.5,33
+10,2,Phase,median,652.3,30
+10,3,Phase,median,632.8,30
+10,4,Phase,median,414.9,30
+10,0,Phase,ridge,583.544,32
+10,1,Phase,ridge,520.4664,33
+10,2,Phase,ridge,672.3593,30
+10,3,Phase,ridge,562.7765,30
+10,4,Phase,ridge,513.886,30
+10,0,Phase,svr,600.1982,32
+10,1,Phase,svr,353.786,33
+10,2,Phase,svr,652.4995,30
+10,3,Phase,svr,631.6028,30
+10,4,Phase,svr,415.2988,30
+10,0,Phase,forest,584.9707,32
+10,1,Phase,forest,518.6835,33
+10,2,Phase,forest,672.6763,30
+10,3,Phase,forest,561.8861,30
+10,4,Phase,forest,514.2896,30
+10,0,Phase,boost,600.2991,32
+10,1,Phase,boost,361.6491,33
+10,2,Phase,boost,652.4003,30
+10,3,Phase,boost,626.6633,30
+10,4,Phase,boost,418.6994,30
+10,0,"Phase, physiology",median,589.888,32
+10,1,"Phase, physiology",median,537.6163,33
+10,2,"Phase, physiology",median,658.1736,30
+10,3,"Phase, physiology",median,689.0013,30
+10,4,"Phase, physiology",median,480.7086,30
+10,0,"Phase, physiology",ridge,584.0661,32
+10,1,"Phase, physiology",ridge,613.5563,33
+10,2,"Phase, physiology",ridge,658.3669,30
+10,3,"Phase, physiology",ridge,599.7016,30
+10,4,"Phase, physiology",ridge,552.2325,30
+10,0,"Phase, physiology",svr,622.5814,32
+10,1,"Phase, physiology",svr,414.7195,33
+10,2,"Phase, physiology",svr,634.4723,30
+10,3,"Phase, physiology",svr,636.3087,30
+10,4,"Phase, physiology",svr,412.3702,30
+10,0,"Phase, physiology",forest,606.3307,32
+10,1,"Phase, physiology",forest,652.5027,33
+10,2,"Phase, physiology",forest,678.632,30
+10,3,"Phase, physiology",forest,608.9071,30
+10,4,"Phase, physiology",forest,543.4837,30
+10,0,"Phase, physiology",boost,694.4317,32
+10,1,"Phase, physiology",boost,556.2018,33
+10,2,"Phase, physiology",boost,635.3891,30
+10,3,"Phase, physiology",boost,642.5418,30
+10,4,"Phase, physiology",boost,482.6576,30
+10,0,"Phase, answer",median,316.0628,32
+10,1,"Phase, answer",median,203.628,33
+10,2,"Phase, answer",median,290.3063,30
+10,3,"Phase, answer",median,424.6282,30
+10,4,"Phase, answer",median,229.757,30
+10,0,"Phase, answer",ridge,324.9588,32
+10,1,"Phase, answer",ridge,255.9835,33
+10,2,"Phase, answer",ridge,309.3653,30
+10,3,"Phase, answer",ridge,400.9192,30
+10,4,"Phase, answer",ridge,232.7642,30
+10,0,"Phase, answer",svr,353.4389,32
+10,1,"Phase, answer",svr,232.1536,33
+10,2,"Phase, answer",svr,342.3683,30
+10,3,"Phase, answer",svr,437.8724,30
+10,4,"Phase, answer",svr,205.6246,30
+10,0,"Phase, answer",forest,393.38,32
+10,1,"Phase, answer",forest,245.4818,33
+10,2,"Phase, answer",forest,281.6687,30
+10,3,"Phase, answer",forest,426.7766,30
+10,4,"Phase, answer",forest,238.7712,30
+10,0,"Phase, answer",boost,361.1833,32
+10,1,"Phase, answer",boost,243.5014,33
+10,2,"Phase, answer",boost,276.1831,30
+10,3,"Phase, answer",boost,455.2004,30
+10,4,"Phase, answer",boost,231.8147,30
+10,0,"Phase, answer, physiology",median,360.8852,32
+10,1,"Phase, answer, physiology",median,215.0973,33
+10,2,"Phase, answer, physiology",median,325.8414,30
+10,3,"Phase, answer, physiology",median,442.3024,30
+10,4,"Phase, answer, physiology",median,246.1354,30
+10,0,"Phase, answer, physiology",ridge,355.897,32
+10,1,"Phase, answer, physiology",ridge,269.5722,33
+10,2,"Phase, answer, physiology",ridge,333.5996,30
+10,3,"Phase, answer, physiology",ridge,427.522,30
+10,4,"Phase, answer, physiology",ridge,243.375,30
+10,0,"Phase, answer, physiology",svr,421.1105,32
+10,1,"Phase, answer, physiology",svr,307.4597,33
+10,2,"Phase, answer, physiology",svr,422.6983,30
+10,3,"Phase, answer, physiology",svr,489.7036,30
+10,4,"Phase, answer, physiology",svr,179.0171,30
+10,0,"Phase, answer, physiology",forest,425.5323,32
+10,1,"Phase, answer, physiology",forest,281.5856,33
+10,2,"Phase, answer, physiology",forest,285.1098,30
+10,3,"Phase, answer, physiology",forest,418.7014,30
+10,4,"Phase, answer, physiology",forest,242.716,30
+10,0,"Phase, answer, physiology",boost,421.0411,32
+10,1,"Phase, answer, physiology",boost,279.4138,33
+10,2,"Phase, answer, physiology",boost,320.5402,30
+10,3,"Phase, answer, physiology",boost,432.6361,30
+10,4,"Phase, answer, physiology",boost,199.2963,30
+10,0,"Phase, physiology (people shared between training and test)",median,559.9294,31
+10,1,"Phase, physiology (people shared between training and test)",median,502.2769,31
+10,2,"Phase, physiology (people shared between training and test)",median,530.7015,31
+10,3,"Phase, physiology (people shared between training and test)",median,571.8479,31
+10,4,"Phase, physiology (people shared between training and test)",median,610.7078,31
+10,0,"Phase, physiology (people shared between training and test)",ridge,617.4004,31
+10,1,"Phase, physiology (people shared between training and test)",ridge,553.0361,31
+10,2,"Phase, physiology (people shared between training and test)",ridge,557.7991,31
+10,3,"Phase, physiology (people shared between training and test)",ridge,526.3057,31
+10,4,"Phase, physiology (people shared between training and test)",ridge,620.748,31
+10,0,"Phase, physiology (people shared between training and test)",svr,522.2548,31
+10,1,"Phase, physiology (people shared between training and test)",svr,498.8775,31
+10,2,"Phase, physiology (people shared between training and test)",svr,466.4574,31
+10,3,"Phase, physiology (people shared between training and test)",svr,586.0056,31
+10,4,"Phase, physiology (people shared between training and test)",svr,535.9318,31
+10,0,"Phase, physiology (people shared between training and test)",forest,614.5433,31
+10,1,"Phase, physiology (people shared between training and test)",forest,482.4808,31
+10,2,"Phase, physiology (people shared between training and test)",forest,561.4895,31
+10,3,"Phase, physiology (people shared between training and test)",forest,531.4298,31
+10,4,"Phase, physiology (people shared between training and test)",forest,592.7843,31
+10,0,"Phase, physiology (people shared between training and test)",boost,533.5116,31
+10,1,"Phase, physiology (people shared between training and test)",boost,421.1014,31
+10,2,"Phase, physiology (people shared between training and test)",boost,421.474,31
+10,3,"Phase, physiology (people shared between training and test)",boost,513.0074,31
+10,4,"Phase, physiology (people shared between training and test)",boost,536.2027,31
+11,0,Phase,median,749.6,33
+11,1,Phase,median,466.6,33
+11,2,Phase,median,359.0,29
+11,3,Phase,median,404.7,30
+11,4,Phase,median,632.0,30
+11,0,Phase,ridge,713.1245,33
+11,1,Phase,ridge,577.3307,33
+11,2,Phase,ridge,486.8428,29
+11,3,Phase,ridge,458.777,30
+11,4,Phase,ridge,606.5819,30
+11,0,Phase,svr,752.6174,33
+11,1,Phase,svr,465.8979,33
+11,2,Phase,svr,368.9997,29
+11,3,Phase,svr,404.9012,30
+11,4,Phase,svr,632.2,30
+11,0,Phase,forest,712.4451,33
+11,1,Phase,forest,576.7893,33
+11,2,Phase,forest,487.4713,29
+11,3,Phase,forest,460.4363,30
+11,4,Phase,forest,607.8797,30
+11,0,Phase,boost,751.1008,33
+11,1,Phase,boost,467.4496,33
+11,2,Phase,boost,367.9237,29
+11,3,Phase,boost,404.5732,30
+11,4,Phase,boost,632.0194,30
+11,0,"Phase, physiology",median,757.0575,33
+11,1,"Phase, physiology",median,562.1699,33
+11,2,"Phase, physiology",median,416.72,29
+11,3,"Phase, physiology",median,534.2251,30
+11,4,"Phase, physiology",median,655.5923,30
+11,0,"Phase, physiology",ridge,735.1888,33
+11,1,"Phase, physiology",ridge,611.4889,33
+11,2,"Phase, physiology",ridge,499.1825,29
+11,3,"Phase, physiology",ridge,508.0689,30
+11,4,"Phase, physiology",ridge,608.36,30
+11,0,"Phase, physiology",svr,731.2174,33
+11,1,"Phase, physiology",svr,591.8039,33
+11,2,"Phase, physiology",svr,359.5735,29
+11,3,"Phase, physiology",svr,390.053,30
+11,4,"Phase, physiology",svr,649.5254,30
+11,0,"Phase, physiology",forest,741.0629,33
+11,1,"Phase, physiology",forest,685.0911,33
+11,2,"Phase, physiology",forest,509.4363,29
+11,3,"Phase, physiology",forest,408.6983,30
+11,4,"Phase, physiology",forest,674.1784,30
+11,0,"Phase, physiology",boost,756.8137,33
+11,1,"Phase, physiology",boost,615.3496,33
+11,2,"Phase, physiology",boost,454.2932,29
+11,3,"Phase, physiology",boost,406.3104,30
+11,4,"Phase, physiology",boost,639.002,30
+11,0,"Phase, answer",median,323.0776,33
+11,1,"Phase, answer",median,300.4023,33
+11,2,"Phase, answer",median,209.1321,29
+11,3,"Phase, answer",median,302.3858,30
+11,4,"Phase, answer",median,400.6495,30
+11,0,"Phase, answer",ridge,308.6577,33
+11,1,"Phase, answer",ridge,311.7772,33
+11,2,"Phase, answer",ridge,235.9379,29
+11,3,"Phase, answer",ridge,303.8535,30
+11,4,"Phase, answer",ridge,385.7524,30
+11,0,"Phase, answer",svr,344.9376,33
+11,1,"Phase, answer",svr,259.6634,33
+11,2,"Phase, answer",svr,188.5168,29
+11,3,"Phase, answer",svr,313.9544,30
+11,4,"Phase, answer",svr,397.1163,30
+11,0,"Phase, answer",forest,320.0152,33
+11,1,"Phase, answer",forest,287.0151,33
+11,2,"Phase, answer",forest,256.0591,29
+11,3,"Phase, answer",forest,328.4742,30
+11,4,"Phase, answer",forest,398.4351,30
+11,0,"Phase, answer",boost,344.1634,33
+11,1,"Phase, answer",boost,234.8094,33
+11,2,"Phase, answer",boost,315.1251,29
+11,3,"Phase, answer",boost,335.9013,30
+11,4,"Phase, answer",boost,387.1017,30
+11,0,"Phase, answer, physiology",median,323.5012,33
+11,1,"Phase, answer, physiology",median,314.2822,33
+11,2,"Phase, answer, physiology",median,208.8529,29
+11,3,"Phase, answer, physiology",median,329.1766,30
+11,4,"Phase, answer, physiology",median,394.0043,30
+11,0,"Phase, answer, physiology",ridge,326.4709,33
+11,1,"Phase, answer, physiology",ridge,310.9594,33
+11,2,"Phase, answer, physiology",ridge,251.9329,29
+11,3,"Phase, answer, physiology",ridge,302.443,30
+11,4,"Phase, answer, physiology",ridge,381.5781,30
+11,0,"Phase, answer, physiology",svr,426.4738,33
+11,1,"Phase, answer, physiology",svr,318.5596,33
+11,2,"Phase, answer, physiology",svr,254.4263,29
+11,3,"Phase, answer, physiology",svr,329.0314,30
+11,4,"Phase, answer, physiology",svr,465.5863,30
+11,0,"Phase, answer, physiology",forest,330.5278,33
+11,1,"Phase, answer, physiology",forest,277.9995,33
+11,2,"Phase, answer, physiology",forest,266.5941,29
+11,3,"Phase, answer, physiology",forest,305.6456,30
+11,4,"Phase, answer, physiology",forest,379.1208,30
+11,0,"Phase, answer, physiology",boost,321.5518,33
+11,1,"Phase, answer, physiology",boost,261.4781,33
+11,2,"Phase, answer, physiology",boost,300.1233,29
+11,3,"Phase, answer, physiology",boost,304.0531,30
+11,4,"Phase, answer, physiology",boost,395.6156,30
+11,0,"Phase, physiology (people shared between training and test)",median,442.7947,31
+11,1,"Phase, physiology (people shared between training and test)",median,388.5835,31
+11,2,"Phase, physiology (people shared between training and test)",median,646.8781,31
+11,3,"Phase, physiology (people shared between training and test)",median,642.5719,31
+11,4,"Phase, physiology (people shared between training and test)",median,678.3864,31
+11,0,"Phase, physiology (people shared between training and test)",ridge,408.1831,31
+11,1,"Phase, physiology (people shared between training and test)",ridge,458.7493,31
+11,2,"Phase, physiology (people shared between training and test)",ridge,660.367,31
+11,3,"Phase, physiology (people shared between training and test)",ridge,697.0563,31
+11,4,"Phase, physiology (people shared between training and test)",ridge,709.1502,31
+11,0,"Phase, physiology (people shared between training and test)",svr,407.116,31
+11,1,"Phase, physiology (people shared between training and test)",svr,388.5846,31
+11,2,"Phase, physiology (people shared between training and test)",svr,621.7084,31
+11,3,"Phase, physiology (people shared between training and test)",svr,618.1847,31
+11,4,"Phase, physiology (people shared between training and test)",svr,551.0683,31
+11,0,"Phase, physiology (people shared between training and test)",forest,466.352,31
+11,1,"Phase, physiology (people shared between training and test)",forest,424.9937,31
+11,2,"Phase, physiology (people shared between training and test)",forest,693.7444,31
+11,3,"Phase, physiology (people shared between training and test)",forest,688.1702,31
+11,4,"Phase, physiology (people shared between training and test)",forest,594.6599,31
+11,0,"Phase, physiology (people shared between training and test)",boost,435.6134,31
+11,1,"Phase, physiology (people shared between training and test)",boost,408.8895,31
+11,2,"Phase, physiology (people shared between training and test)",boost,615.2776,31
+11,3,"Phase, physiology (people shared between training and test)",boost,593.563,31
+11,4,"Phase, physiology (people shared between training and test)",boost,507.3609,31
+12,0,Phase,median,597.3,33
+12,1,Phase,median,630.4,33
+12,2,Phase,median,345.4,29
+12,3,Phase,median,446.4,30
+12,4,Phase,median,639.8,30
+12,0,Phase,ridge,648.0671,33
+12,1,Phase,ridge,715.0461,33
+12,2,Phase,ridge,453.6545,29
+12,3,Phase,ridge,383.5161,30
+12,4,Phase,ridge,607.9596,30
+12,0,Phase,svr,597.2973,33
+12,1,Phase,svr,630.999,33
+12,2,Phase,svr,345.8028,29
+12,3,Phase,svr,443.6004,30
+12,4,Phase,svr,640.3994,30
+12,0,Phase,forest,645.9087,33
+12,1,Phase,forest,714.5634,33
+12,2,Phase,forest,456.0479,29
+12,3,Phase,forest,383.4476,30
+12,4,Phase,forest,609.0331,30
+12,0,Phase,boost,598.7993,33
+12,1,Phase,boost,631.1504,33
+12,2,Phase,boost,345.5737,29
+12,3,Phase,boost,443.4936,30
+12,4,Phase,boost,639.9996,30
+12,0,"Phase, physiology",median,624.6576,33
+12,1,"Phase, physiology",median,666.0349,33
+12,2,"Phase, physiology",median,414.9808,29
+12,3,"Phase, physiology",median,458.728,30
+12,4,"Phase, physiology",median,671.4683,30
+12,0,"Phase, physiology",ridge,672.2921,33
+12,1,"Phase, physiology",ridge,751.0255,33
+12,2,"Phase, physiology",ridge,495.5884,29
+12,3,"Phase, physiology",ridge,382.0212,30
+12,4,"Phase, physiology",ridge,643.5139,30
+12,0,"Phase, physiology",svr,641.1791,33
+12,1,"Phase, physiology",svr,673.1243,33
+12,2,"Phase, physiology",svr,304.2254,29
+12,3,"Phase, physiology",svr,470.8389,30
+12,4,"Phase, physiology",svr,693.5148,30
+12,0,"Phase, physiology",forest,659.3711,33
+12,1,"Phase, physiology",forest,805.2805,33
+12,2,"Phase, physiology",forest,446.8704,29
+12,3,"Phase, physiology",forest,425.3575,30
+12,4,"Phase, physiology",forest,739.0868,30
+12,0,"Phase, physiology",boost,668.6577,33
+12,1,"Phase, physiology",boost,720.4248,33
+12,2,"Phase, physiology",boost,348.7847,29
+12,3,"Phase, physiology",boost,449.1363,30
+12,4,"Phase, physiology",boost,782.1557,30
+12,0,"Phase, answer",median,324.4424,33
+12,1,"Phase, answer",median,335.9995,33
+12,2,"Phase, answer",median,267.3105,29
+12,3,"Phase, answer",median,254.3231,30
+12,4,"Phase, answer",median,349.7752,30
+12,0,"Phase, answer",ridge,316.9409,33
+12,1,"Phase, answer",ridge,349.3335,33
+12,2,"Phase, answer",ridge,277.7547,29
+12,3,"Phase, answer",ridge,237.6054,30
+12,4,"Phase, answer",ridge,359.1672,30
+12,0,"Phase, answer",svr,355.9496,33
+12,1,"Phase, answer",svr,258.2331,33
+12,2,"Phase, answer",svr,272.2997,29
+12,3,"Phase, answer",svr,279.812,30
+12,4,"Phase, answer",svr,352.5704,30
+12,0,"Phase, answer",forest,380.542,33
+12,1,"Phase, answer",forest,283.8943,33
+12,2,"Phase, answer",forest,273.4998,29
+12,3,"Phase, answer",forest,263.6588,30
+12,4,"Phase, answer",forest,367.0142,30
+12,0,"Phase, answer",boost,368.9526,33
+12,1,"Phase, answer",boost,278.134,33
+12,2,"Phase, answer",boost,279.4416,29
+12,3,"Phase, answer",boost,350.0825,30
+12,4,"Phase, answer",boost,369.6539,30
+12,0,"Phase, answer, physiology",median,346.906,33
+12,1,"Phase, answer, physiology",median,334.4846,33
+12,2,"Phase, answer, physiology",median,268.848,29
+12,3,"Phase, answer, physiology",median,253.3408,30
+12,4,"Phase, answer, physiology",median,343.6758,30
+12,0,"Phase, answer, physiology",ridge,360.3366,33
+12,1,"Phase, answer, physiology",ridge,356.6765,33
+12,2,"Phase, answer, physiology",ridge,296.0487,29
+12,3,"Phase, answer, physiology",ridge,250.4453,30
+12,4,"Phase, answer, physiology",ridge,358.3039,30
+12,0,"Phase, answer, physiology",svr,406.0722,33
+12,1,"Phase, answer, physiology",svr,423.828,33
+12,2,"Phase, answer, physiology",svr,262.1282,29
+12,3,"Phase, answer, physiology",svr,246.4411,30
+12,4,"Phase, answer, physiology",svr,425.2545,30
+12,0,"Phase, answer, physiology",forest,342.9774,33
+12,1,"Phase, answer, physiology",forest,298.5143,33
+12,2,"Phase, answer, physiology",forest,297.7441,29
+12,3,"Phase, answer, physiology",forest,255.3395,30
+12,4,"Phase, answer, physiology",forest,397.1837,30
+12,0,"Phase, answer, physiology",boost,386.9104,33
+12,1,"Phase, answer, physiology",boost,282.514,33
+12,2,"Phase, answer, physiology",boost,243.8466,29
+12,3,"Phase, answer, physiology",boost,310.9227,30
+12,4,"Phase, answer, physiology",boost,439.0351,30
+12,0,"Phase, physiology (people shared between training and test)",median,488.8814,31
+12,1,"Phase, physiology (people shared between training and test)",median,540.4602,31
+12,2,"Phase, physiology (people shared between training and test)",median,511.3427,31
+12,3,"Phase, physiology (people shared between training and test)",median,658.3931,31
+12,4,"Phase, physiology (people shared between training and test)",median,592.6869,31
+12,0,"Phase, physiology (people shared between training and test)",ridge,516.1553,31
+12,1,"Phase, physiology (people shared between training and test)",ridge,565.1785,31
+12,2,"Phase, physiology (people shared between training and test)",ridge,544.8916,31
+12,3,"Phase, physiology (people shared between training and test)",ridge,648.3355,31
+12,4,"Phase, physiology (people shared between training and test)",ridge,572.6452,31
+12,0,"Phase, physiology (people shared between training and test)",svr,432.0565,31
+12,1,"Phase, physiology (people shared between training and test)",svr,464.422,31
+12,2,"Phase, physiology (people shared between training and test)",svr,437.6733,31
+12,3,"Phase, physiology (people shared between training and test)",svr,651.867,31
+12,4,"Phase, physiology (people shared between training and test)",svr,575.8899,31
+12,0,"Phase, physiology (people shared between training and test)",forest,505.9846,31
+12,1,"Phase, physiology (people shared between training and test)",forest,602.2251,31
+12,2,"Phase, physiology (people shared between training and test)",forest,545.1932,31
+12,3,"Phase, physiology (people shared between training and test)",forest,605.8655,31
+12,4,"Phase, physiology (people shared between training and test)",forest,553.5554,31
+12,0,"Phase, physiology (people shared between training and test)",boost,436.231,31
+12,1,"Phase, physiology (people shared between training and test)",boost,497.9383,31
+12,2,"Phase, physiology (people shared between training and test)",boost,492.8632,31
+12,3,"Phase, physiology (people shared between training and test)",boost,599.9204,31
+12,4,"Phase, physiology (people shared between training and test)",boost,514.39,31
+13,0,Phase,median,399.7,33
+13,1,Phase,median,457.2,32
+13,2,Phase,median,770.1,30
+13,3,Phase,median,396.5,30
+13,4,Phase,median,560.7,30
+13,0,Phase,ridge,506.5962,33
+13,1,Phase,ridge,501.1406,32
+13,2,Phase,ridge,747.5685,30
+13,3,Phase,ridge,460.7991,30
+13,4,Phase,ridge,605.8156,30
+13,0,Phase,svr,399.1996,33
+13,1,Phase,svr,457.2002,32
+13,2,Phase,svr,769.3012,30
+13,3,Phase,svr,394.0992,30
+13,4,Phase,svr,560.9005,30
+13,0,Phase,forest,505.1194,33
+13,1,Phase,forest,501.2778,32
+13,2,Phase,forest,746.2493,30
+13,3,Phase,forest,461.1144,30
+13,4,Phase,forest,607.4648,30
+13,0,Phase,boost,399.6993,33
+13,1,Phase,boost,457.3926,32
+13,2,Phase,boost,769.2185,30
+13,3,Phase,boost,394.5993,30
+13,4,Phase,boost,560.8003,30
+13,0,"Phase, physiology",median,429.5336,33
+13,1,"Phase, physiology",median,553.3645,32
+13,2,"Phase, physiology",median,767.2745,30
+13,3,"Phase, physiology",median,413.503,30
+13,4,"Phase, physiology",median,610.8069,30
+13,0,"Phase, physiology",ridge,531.6176,33
+13,1,"Phase, physiology",ridge,571.1712,32
+13,2,"Phase, physiology",ridge,745.4257,30
+13,3,"Phase, physiology",ridge,444.9389,30
+13,4,"Phase, physiology",ridge,616.6552,30
+13,0,"Phase, physiology",svr,344.922,33
+13,1,"Phase, physiology",svr,457.776,32
+13,2,"Phase, physiology",svr,749.0361,30
+13,3,"Phase, physiology",svr,411.4502,30
+13,4,"Phase, physiology",svr,608.3708,30
+13,0,"Phase, physiology",forest,471.1893,33
+13,1,"Phase, physiology",forest,637.2591,32
+13,2,"Phase, physiology",forest,657.6948,30
+13,3,"Phase, physiology",forest,588.6207,30
+13,4,"Phase, physiology",forest,659.7872,30
+13,0,"Phase, physiology",boost,396.3588,33
+13,1,"Phase, physiology",boost,510.4147,32
+13,2,"Phase, physiology",boost,695.9657,30
+13,3,"Phase, physiology",boost,528.7357,30
+13,4,"Phase, physiology",boost,674.5603,30
+13,0,"Phase, answer",median,189.8697,33
+13,1,"Phase, answer",median,320.9278,32
+13,2,"Phase, answer",median,450.2905,30
+13,3,"Phase, answer",median,206.2238,30
+13,4,"Phase, answer",median,292.0473,30
+13,0,"Phase, answer",ridge,212.3816,33
+13,1,"Phase, answer",ridge,331.1494,32
+13,2,"Phase, answer",ridge,435.018,30
+13,3,"Phase, answer",ridge,235.6774,30
+13,4,"Phase, answer",ridge,297.0467,30
+13,0,"Phase, answer",svr,206.886,33
+13,1,"Phase, answer",svr,342.4319,32
+13,2,"Phase, answer",svr,471.9754,30
+13,3,"Phase, answer",svr,221.2049,30
+13,4,"Phase, answer",svr,320.0106,30
+13,0,"Phase, answer",forest,222.5454,33
+13,1,"Phase, answer",forest,342.3439,32
+13,2,"Phase, answer",forest,412.5634,30
+13,3,"Phase, answer",forest,276.3126,30
+13,4,"Phase, answer",forest,277.1737,30
+13,0,"Phase, answer",boost,239.2943,33
+13,1,"Phase, answer",boost,358.2637,32
+13,2,"Phase, answer",boost,405.8647,30
+13,3,"Phase, answer",boost,232.6713,30
+13,4,"Phase, answer",boost,298.579,30
+13,0,"Phase, answer, physiology",median,205.8977,33
+13,1,"Phase, answer, physiology",median,340.4689,32
+13,2,"Phase, answer, physiology",median,475.5606,30
+13,3,"Phase, answer, physiology",median,218.73,30
+13,4,"Phase, answer, physiology",median,293.0506,30
+13,0,"Phase, answer, physiology",ridge,233.0109,33
+13,1,"Phase, answer, physiology",ridge,355.3435,32
+13,2,"Phase, answer, physiology",ridge,441.2076,30
+13,3,"Phase, answer, physiology",ridge,237.4868,30
+13,4,"Phase, answer, physiology",ridge,301.9053,30
+13,0,"Phase, answer, physiology",svr,219.4269,33
+13,1,"Phase, answer, physiology",svr,384.0034,32
+13,2,"Phase, answer, physiology",svr,531.692,30
+13,3,"Phase, answer, physiology",svr,260.4654,30
+13,4,"Phase, answer, physiology",svr,335.9865,30
+13,0,"Phase, answer, physiology",forest,257.8484,33
+13,1,"Phase, answer, physiology",forest,331.5791,32
+13,2,"Phase, answer, physiology",forest,397.8129,30
+13,3,"Phase, answer, physiology",forest,258.5932,30
+13,4,"Phase, answer, physiology",forest,279.7291,30
+13,0,"Phase, answer, physiology",boost,268.6083,33
+13,1,"Phase, answer, physiology",boost,362.7812,32
+13,2,"Phase, answer, physiology",boost,399.1495,30
+13,3,"Phase, answer, physiology",boost,260.0719,30
+13,4,"Phase, answer, physiology",boost,323.7995,30
+13,0,"Phase, physiology (people shared between training and test)",median,406.6985,31
+13,1,"Phase, physiology (people shared between training and test)",median,690.6819,31
+13,2,"Phase, physiology (people shared between training and test)",median,447.3619,31
+13,3,"Phase, physiology (people shared between training and test)",median,560.03,31
+13,4,"Phase, physiology (people shared between training and test)",median,621.6737,31
+13,0,"Phase, physiology (people shared between training and test)",ridge,492.9705,31
+13,1,"Phase, physiology (people shared between training and test)",ridge,651.6393,31
+13,2,"Phase, physiology (people shared between training and test)",ridge,522.6434,31
+13,3,"Phase, physiology (people shared between training and test)",ridge,572.2508,31
+13,4,"Phase, physiology (people shared between training and test)",ridge,612.6056,31
+13,0,"Phase, physiology (people shared between training and test)",svr,395.6805,31
+13,1,"Phase, physiology (people shared between training and test)",svr,648.8541,31
+13,2,"Phase, physiology (people shared between training and test)",svr,402.7403,31
+13,3,"Phase, physiology (people shared between training and test)",svr,484.405,31
+13,4,"Phase, physiology (people shared between training and test)",svr,617.7595,31
+13,0,"Phase, physiology (people shared between training and test)",forest,537.1455,31
+13,1,"Phase, physiology (people shared between training and test)",forest,628.671,31
+13,2,"Phase, physiology (people shared between training and test)",forest,516.5977,31
+13,3,"Phase, physiology (people shared between training and test)",forest,636.2049,31
+13,4,"Phase, physiology (people shared between training and test)",forest,566.3192,31
+13,0,"Phase, physiology (people shared between training and test)",boost,404.2851,31
+13,1,"Phase, physiology (people shared between training and test)",boost,578.4359,31
+13,2,"Phase, physiology (people shared between training and test)",boost,444.8201,31
+13,3,"Phase, physiology (people shared between training and test)",boost,563.4295,31
+13,4,"Phase, physiology (people shared between training and test)",boost,553.7332,31
+14,0,Phase,median,372.6,32
+14,1,Phase,median,397.4,33
+14,2,Phase,median,1051.3,30
+14,3,Phase,median,373.1,30
+14,4,Phase,median,463.2,30
+14,0,Phase,ridge,484.6219,32
+14,1,Phase,ridge,429.0567,33
+14,2,Phase,ridge,973.0809,30
+14,3,Phase,ridge,499.6262,30
+14,4,Phase,ridge,544.4693,30
+14,0,Phase,svr,363.0009,32
+14,1,Phase,svr,397.6979,33
+14,2,Phase,svr,1050.9005,30
+14,3,Phase,svr,366.1027,30
+14,4,Phase,svr,463.6006,30
+14,0,Phase,forest,484.4215,32
+14,1,Phase,forest,427.8824,33
+14,2,Phase,forest,973.1785,30
+14,3,Phase,forest,501.9782,30
+14,4,Phase,forest,545.6968,30
+14,0,Phase,boost,378.0378,32
+14,1,Phase,boost,395.9009,33
+14,2,Phase,boost,1048.8781,30
+14,3,Phase,boost,368.8753,30
+14,4,Phase,boost,463.288,30
+14,0,"Phase, physiology",median,448.6894,32
+14,1,"Phase, physiology",median,403.3561,33
+14,2,"Phase, physiology",median,1053.2815,30
+14,3,"Phase, physiology",median,492.6584,30
+14,4,"Phase, physiology",median,625.8111,30
+14,0,"Phase, physiology",ridge,502.7359,32
+14,1,"Phase, physiology",ridge,425.287,33
+14,2,"Phase, physiology",ridge,976.8483,30
+14,3,"Phase, physiology",ridge,593.475,30
+14,4,"Phase, physiology",ridge,710.1537,30
+14,0,"Phase, physiology",svr,404.653,32
+14,1,"Phase, physiology",svr,476.9697,33
+14,2,"Phase, physiology",svr,1030.4778,30
+14,3,"Phase, physiology",svr,390.6119,30
+14,4,"Phase, physiology",svr,626.0738,30
+14,0,"Phase, physiology",forest,520.9063,32
+14,1,"Phase, physiology",forest,495.0064,33
+14,2,"Phase, physiology",forest,914.0114,30
+14,3,"Phase, physiology",forest,668.7157,30
+14,4,"Phase, physiology",forest,692.2102,30
+14,0,"Phase, physiology",boost,460.6727,32
+14,1,"Phase, physiology",boost,458.747,33
+14,2,"Phase, physiology",boost,894.7265,30
+14,3,"Phase, physiology",boost,625.8295,30
+14,4,"Phase, physiology",boost,617.5011,30
+14,0,"Phase, answer",median,218.7065,32
+14,1,"Phase, answer",median,274.7627,33
+14,2,"Phase, answer",median,500.204,30
+14,3,"Phase, answer",median,241.8174,30
+14,4,"Phase, answer",median,300.6568,30
+14,0,"Phase, answer",ridge,258.0794,32
+14,1,"Phase, answer",ridge,303.8386,33
+14,2,"Phase, answer",ridge,432.4658,30
+14,3,"Phase, answer",ridge,287.0139,30
+14,4,"Phase, answer",ridge,267.361,30
+14,0,"Phase, answer",svr,217.6259,32
+14,1,"Phase, answer",svr,296.4857,33
+14,2,"Phase, answer",svr,697.3144,30
+14,3,"Phase, answer",svr,270.0813,30
+14,4,"Phase, answer",svr,233.103,30
+14,0,"Phase, answer",forest,290.199,32
+14,1,"Phase, answer",forest,327.774,33
+14,2,"Phase, answer",forest,438.4459,30
+14,3,"Phase, answer",forest,294.2622,30
+14,4,"Phase, answer",forest,273.9277,30
+14,0,"Phase, answer",boost,259.3417,32
+14,1,"Phase, answer",boost,314.2975,33
+14,2,"Phase, answer",boost,490.1325,30
+14,3,"Phase, answer",boost,264.7468,30
+14,4,"Phase, answer",boost,257.6766,30
+14,0,"Phase, answer, physiology",median,237.3305,32
+14,1,"Phase, answer, physiology",median,286.9278,33
+14,2,"Phase, answer, physiology",median,480.6796,30
+14,3,"Phase, answer, physiology",median,284.0476,30
+14,4,"Phase, answer, physiology",median,303.6256,30
+14,0,"Phase, answer, physiology",ridge,253.5441,32
+14,1,"Phase, answer, physiology",ridge,317.1053,33
+14,2,"Phase, answer, physiology",ridge,437.4033,30
+14,3,"Phase, answer, physiology",ridge,315.1435,30
+14,4,"Phase, answer, physiology",ridge,303.951,30
+14,0,"Phase, answer, physiology",svr,232.6146,32
+14,1,"Phase, answer, physiology",svr,347.8617,33
+14,2,"Phase, answer, physiology",svr,767.1297,30
+14,3,"Phase, answer, physiology",svr,326.3562,30
+14,4,"Phase, answer, physiology",svr,345.8772,30
+14,0,"Phase, answer, physiology",forest,300.5362,32
+14,1,"Phase, answer, physiology",forest,308.9754,33
+14,2,"Phase, answer, physiology",forest,534.2366,30
+14,3,"Phase, answer, physiology",forest,338.1976,30
+14,4,"Phase, answer, physiology",forest,315.8998,30
+14,0,"Phase, answer, physiology",boost,283.2908,32
+14,1,"Phase, answer, physiology",boost,296.3648,33
+14,2,"Phase, answer, physiology",boost,592.9047,30
+14,3,"Phase, answer, physiology",boost,356.0555,30
+14,4,"Phase, answer, physiology",boost,302.105,30
+14,0,"Phase, physiology (people shared between training and test)",median,476.8597,31
+14,1,"Phase, physiology (people shared between training and test)",median,890.588,31
+14,2,"Phase, physiology (people shared between training and test)",median,476.7983,31
+14,3,"Phase, physiology (people shared between training and test)",median,594.4987,31
+14,4,"Phase, physiology (people shared between training and test)",median,423.4871,31
+14,0,"Phase, physiology (people shared between training and test)",ridge,511.9603,31
+14,1,"Phase, physiology (people shared between training and test)",ridge,764.6981,31
+14,2,"Phase, physiology (people shared between training and test)",ridge,547.6072,31
+14,3,"Phase, physiology (people shared between training and test)",ridge,602.6127,31
+14,4,"Phase, physiology (people shared between training and test)",ridge,508.6559,31
+14,0,"Phase, physiology (people shared between training and test)",svr,431.2206,31
+14,1,"Phase, physiology (people shared between training and test)",svr,864.9865,31
+14,2,"Phase, physiology (people shared between training and test)",svr,374.8312,31
+14,3,"Phase, physiology (people shared between training and test)",svr,593.8832,31
+14,4,"Phase, physiology (people shared between training and test)",svr,427.4528,31
+14,0,"Phase, physiology (people shared between training and test)",forest,531.1546,31
+14,1,"Phase, physiology (people shared between training and test)",forest,713.233,31
+14,2,"Phase, physiology (people shared between training and test)",forest,512.4855,31
+14,3,"Phase, physiology (people shared between training and test)",forest,671.7671,31
+14,4,"Phase, physiology (people shared between training and test)",forest,495.7373,31
+14,0,"Phase, physiology (people shared between training and test)",boost,407.6473,31
+14,1,"Phase, physiology (people shared between training and test)",boost,715.3053,31
+14,2,"Phase, physiology (people shared between training and test)",boost,415.6576,31
+14,3,"Phase, physiology (people shared between training and test)",boost,629.1777,31
+14,4,"Phase, physiology (people shared between training and test)",boost,463.6908,31
+15,0,Phase,median,613.0,33
+15,1,Phase,median,679.5,33
+15,2,Phase,median,450.7,30
+15,3,Phase,median,464.1,30
+15,4,Phase,median,472.0,29
+15,0,Phase,ridge,495.6542,33
+15,1,Phase,ridge,707.7921,33
+15,2,Phase,ridge,500.9861,30
+15,3,Phase,ridge,634.3798,30
+15,4,Phase,ridge,508.8416,29
+15,0,Phase,svr,616.5154,33
+15,1,Phase,svr,677.9996,33
+15,2,Phase,svr,457.1,30
+15,3,Phase,svr,465.1038,30
+15,4,Phase,svr,470.3995,29
+15,0,Phase,forest,496.3301,33
+15,1,Phase,forest,708.0564,33
+15,2,Phase,forest,498.454,30
+15,3,Phase,forest,635.4229,30
+15,4,Phase,forest,510.119,29
+15,0,Phase,boost,610.9006,33
+15,1,Phase,boost,678.6504,33
+15,2,Phase,boost,452.0071,30
+15,3,Phase,boost,464.4998,30
+15,4,Phase,boost,471.2472,29
+15,0,"Phase, physiology",median,592.3518,33
+15,1,"Phase, physiology",median,749.4856,33
+15,2,"Phase, physiology",median,555.8054,30
+15,3,"Phase, physiology",median,513.1347,30
+15,4,"Phase, physiology",median,546.5922,29
+15,0,"Phase, physiology",ridge,513.0716,33
+15,1,"Phase, physiology",ridge,730.0552,33
+15,2,"Phase, physiology",ridge,520.5386,30
+15,3,"Phase, physiology",ridge,656.6288,30
+15,4,"Phase, physiology",ridge,517.1486,29
+15,0,"Phase, physiology",svr,588.6591,33
+15,1,"Phase, physiology",svr,681.974,33
+15,2,"Phase, physiology",svr,540.4743,30
+15,3,"Phase, physiology",svr,418.9836,30
+15,4,"Phase, physiology",svr,439.7168,29
+15,0,"Phase, physiology",forest,487.2459,33
+15,1,"Phase, physiology",forest,747.7682,33
+15,2,"Phase, physiology",forest,541.7809,30
+15,3,"Phase, physiology",forest,673.0585,30
+15,4,"Phase, physiology",forest,521.0409,29
+15,0,"Phase, physiology",boost,562.5854,33
+15,1,"Phase, physiology",boost,703.5849,33
+15,2,"Phase, physiology",boost,510.7327,30
+15,3,"Phase, physiology",boost,584.0577,30
+15,4,"Phase, physiology",boost,608.6244,29
+15,0,"Phase, answer",median,401.3224,33
+15,1,"Phase, answer",median,375.7304,33
+15,2,"Phase, answer",median,240.2202,30
+15,3,"Phase, answer",median,160.8838,30
+15,4,"Phase, answer",median,341.5804,29
+15,0,"Phase, answer",ridge,383.4035,33
+15,1,"Phase, answer",ridge,348.6163,33
+15,2,"Phase, answer",ridge,236.3113,30
+15,3,"Phase, answer",ridge,216.8116,30
+15,4,"Phase, answer",ridge,362.4228,29
+15,0,"Phase, answer",svr,401.6082,33
+15,1,"Phase, answer",svr,362.7765,33
+15,2,"Phase, answer",svr,279.3924,30
+15,3,"Phase, answer",svr,198.5877,30
+15,4,"Phase, answer",svr,338.3213,29
+15,0,"Phase, answer",forest,436.4643,33
+15,1,"Phase, answer",forest,307.8423,33
+15,2,"Phase, answer",forest,258.0132,30
+15,3,"Phase, answer",forest,171.3093,30
+15,4,"Phase, answer",forest,381.5197,29
+15,0,"Phase, answer",boost,414.9697,33
+15,1,"Phase, answer",boost,296.5247,33
+15,2,"Phase, answer",boost,293.6528,30
+15,3,"Phase, answer",boost,177.7851,30
+15,4,"Phase, answer",boost,368.0661,29
+15,0,"Phase, answer, physiology",median,407.8001,33
+15,1,"Phase, answer, physiology",median,389.9755,33
+15,2,"Phase, answer, physiology",median,250.2759,30
+15,3,"Phase, answer, physiology",median,186.8522,30
+15,4,"Phase, answer, physiology",median,345.7742,29
+15,0,"Phase, answer, physiology",ridge,380.3283,33
+15,1,"Phase, answer, physiology",ridge,370.442,33
+15,2,"Phase, answer, physiology",ridge,241.3905,30
+15,3,"Phase, answer, physiology",ridge,231.8193,30
+15,4,"Phase, answer, physiology",ridge,372.384,29
+15,0,"Phase, answer, physiology",svr,421.0681,33
+15,1,"Phase, answer, physiology",svr,445.5353,33
+15,2,"Phase, answer, physiology",svr,315.0498,30
+15,3,"Phase, answer, physiology",svr,252.4278,30
+15,4,"Phase, answer, physiology",svr,313.1173,29
+15,0,"Phase, answer, physiology",forest,450.621,33
+15,1,"Phase, answer, physiology",forest,305.5903,33
+15,2,"Phase, answer, physiology",forest,272.0263,30
+15,3,"Phase, answer, physiology",forest,197.3547,30
+15,4,"Phase, answer, physiology",forest,372.6038,29
+15,0,"Phase, answer, physiology",boost,422.4919,33
+15,1,"Phase, answer, physiology",boost,313.5037,33
+15,2,"Phase, answer, physiology",boost,253.4798,30
+15,3,"Phase, answer, physiology",boost,220.9448,30
+15,4,"Phase, answer, physiology",boost,364.5796,29
+15,0,"Phase, physiology (people shared between training and test)",median,591.5527,31
+15,1,"Phase, physiology (people shared between training and test)",median,688.61,31
+15,2,"Phase, physiology (people shared between training and test)",median,431.5265,31
+15,3,"Phase, physiology (people shared between training and test)",median,456.8435,31
+15,4,"Phase, physiology (people shared between training and test)",median,617.7367,31
+15,0,"Phase, physiology (people shared between training and test)",ridge,625.142,31
+15,1,"Phase, physiology (people shared between training and test)",ridge,653.935,31
+15,2,"Phase, physiology (people shared between training and test)",ridge,466.3424,31
+15,3,"Phase, physiology (people shared between training and test)",ridge,522.5091,31
+15,4,"Phase, physiology (people shared between training and test)",ridge,620.634,31
+15,0,"Phase, physiology (people shared between training and test)",svr,543.3679,31
+15,1,"Phase, physiology (people shared between training and test)",svr,649.4097,31
+15,2,"Phase, physiology (people shared between training and test)",svr,395.1181,31
+15,3,"Phase, physiology (people shared between training and test)",svr,397.6438,31
+15,4,"Phase, physiology (people shared between training and test)",svr,567.3871,31
+15,0,"Phase, physiology (people shared between training and test)",forest,685.1398,31
+15,1,"Phase, physiology (people shared between training and test)",forest,622.2294,31
+15,2,"Phase, physiology (people shared between training and test)",forest,453.8573,31
+15,3,"Phase, physiology (people shared between training and test)",forest,478.0136,31
+15,4,"Phase, physiology (people shared between training and test)",forest,572.5852,31
+15,0,"Phase, physiology (people shared between training and test)",boost,531.2684,31
+15,1,"Phase, physiology (people shared between training and test)",boost,614.1745,31
+15,2,"Phase, physiology (people shared between training and test)",boost,451.2651,31
+15,3,"Phase, physiology (people shared between training and test)",boost,390.0605,31
+15,4,"Phase, physiology (people shared between training and test)",boost,478.1509,31
+16,0,Phase,median,258.3,33
+16,1,Phase,median,713.3,32
+16,2,Phase,median,393.3,30
+16,3,Phase,median,576.4,30
+16,4,Phase,median,704.6,30
+16,0,Phase,ridge,471.6009,33
+16,1,Phase,ridge,669.6758,32
+16,2,Phase,ridge,519.8454,30
+16,3,Phase,ridge,566.0768,30
+16,4,Phase,ridge,671.5866,30
+16,0,Phase,svr,263.8005,33
+16,1,Phase,svr,715.8997,32
+16,2,Phase,svr,393.7015,30
+16,3,Phase,svr,576.8013,30
+16,4,Phase,svr,703.4005,30
+16,0,Phase,forest,472.6563,33
+16,1,Phase,forest,672.0694,32
+16,2,Phase,forest,522.7654,30
+16,3,Phase,forest,565.2965,30
+16,4,Phase,forest,671.4818,30
+16,0,Phase,boost,260.7998,33
+16,1,Phase,boost,713.2996,32
+16,2,Phase,boost,396.6167,30
+16,3,Phase,boost,576.6732,30
+16,4,Phase,boost,702.8673,30
+16,0,"Phase, physiology",median,334.7022,33
+16,1,"Phase, physiology",median,745.1012,32
+16,2,"Phase, physiology",median,419.9187,30
+16,3,"Phase, physiology",median,612.3891,30
+16,4,"Phase, physiology",median,726.3135,30
+16,0,"Phase, physiology",ridge,496.6401,33
+16,1,"Phase, physiology",ridge,700.5351,32
+16,2,"Phase, physiology",ridge,524.6207,30
+16,3,"Phase, physiology",ridge,633.5251,30
+16,4,"Phase, physiology",ridge,676.346,30
+16,0,"Phase, physiology",svr,332.063,33
+16,1,"Phase, physiology",svr,745.002,32
+16,2,"Phase, physiology",svr,383.6527,30
+16,3,"Phase, physiology",svr,574.4352,30
+16,4,"Phase, physiology",svr,649.0358,30
+16,0,"Phase, physiology",forest,586.9307,33
+16,1,"Phase, physiology",forest,767.3876,32
+16,2,"Phase, physiology",forest,500.3571,30
+16,3,"Phase, physiology",forest,593.4711,30
+16,4,"Phase, physiology",forest,650.314,30
+16,0,"Phase, physiology",boost,565.3338,33
+16,1,"Phase, physiology",boost,726.1959,32
+16,2,"Phase, physiology",boost,465.7709,30
+16,3,"Phase, physiology",boost,580.4814,30
+16,4,"Phase, physiology",boost,606.8182,30
+16,0,"Phase, answer",median,206.4844,33
+16,1,"Phase, answer",median,396.3296,32
+16,2,"Phase, answer",median,320.7188,30
+16,3,"Phase, answer",median,240.5156,30
+16,4,"Phase, answer",median,376.677,30
+16,0,"Phase, answer",ridge,242.8379,33
+16,1,"Phase, answer",ridge,392.8049,32
+16,2,"Phase, answer",ridge,326.8367,30
+16,3,"Phase, answer",ridge,247.2287,30
+16,4,"Phase, answer",ridge,358.5127,30
+16,0,"Phase, answer",svr,218.8842,33
+16,1,"Phase, answer",svr,399.5904,32
+16,2,"Phase, answer",svr,305.3462,30
+16,3,"Phase, answer",svr,292.8707,30
+16,4,"Phase, answer",svr,383.5957,30
+16,0,"Phase, answer",forest,314.6275,33
+16,1,"Phase, answer",forest,319.529,32
+16,2,"Phase, answer",forest,320.8161,30
+16,3,"Phase, answer",forest,286.8591,30
+16,4,"Phase, answer",forest,326.8513,30
+16,0,"Phase, answer",boost,256.9394,33
+16,1,"Phase, answer",boost,325.2164,32
+16,2,"Phase, answer",boost,306.0123,30
+16,3,"Phase, answer",boost,270.7986,30
+16,4,"Phase, answer",boost,364.4239,30
+16,0,"Phase, answer, physiology",median,221.8569,33
+16,1,"Phase, answer, physiology",median,385.4064,32
+16,2,"Phase, answer, physiology",median,337.2972,30
+16,3,"Phase, answer, physiology",median,241.3858,30
+16,4,"Phase, answer, physiology",median,397.5179,30
+16,0,"Phase, answer, physiology",ridge,274.0162,33
+16,1,"Phase, answer, physiology",ridge,403.9168,32
+16,2,"Phase, answer, physiology",ridge,337.1483,30
+16,3,"Phase, answer, physiology",ridge,265.3775,30
+16,4,"Phase, answer, physiology",ridge,355.3856,30
+16,0,"Phase, answer, physiology",svr,200.0659,33
+16,1,"Phase, answer, physiology",svr,470.2872,32
+16,2,"Phase, answer, physiology",svr,313.3699,30
+16,3,"Phase, answer, physiology",svr,311.9777,30
+16,4,"Phase, answer, physiology",svr,459.9007,30
+16,0,"Phase, answer, physiology",forest,297.4907,33
+16,1,"Phase, answer, physiology",forest,326.2596,32
+16,2,"Phase, answer, physiology",forest,306.1554,30
+16,3,"Phase, answer, physiology",forest,250.1123,30
+16,4,"Phase, answer, physiology",forest,347.399,30
+16,0,"Phase, answer, physiology",boost,302.1445,33
+16,1,"Phase, answer, physiology",boost,363.5557,32
+16,2,"Phase, answer, physiology",boost,291.0386,30
+16,3,"Phase, answer, physiology",boost,277.1152,30
+16,4,"Phase, answer, physiology",boost,393.9311,30
+16,0,"Phase, physiology (people shared between training and test)",median,573.6427,31
+16,1,"Phase, physiology (people shared between training and test)",median,525.5753,31
+16,2,"Phase, physiology (people shared between training and test)",median,423.9721,31
+16,3,"Phase, physiology (people shared between training and test)",median,620.9662,31
+16,4,"Phase, physiology (people shared between training and test)",median,530.9572,31
+16,0,"Phase, physiology (people shared between training and test)",ridge,608.1629,31
+16,1,"Phase, physiology (people shared between training and test)",ridge,535.2021,31
+16,2,"Phase, physiology (people shared between training and test)",ridge,491.0372,31
+16,3,"Phase, physiology (people shared between training and test)",ridge,647.3909,31
+16,4,"Phase, physiology (people shared between training and test)",ridge,546.0447,31
+16,0,"Phase, physiology (people shared between training and test)",svr,492.8347,31
+16,1,"Phase, physiology (people shared between training and test)",svr,484.9169,31
+16,2,"Phase, physiology (people shared between training and test)",svr,436.0822,31
+16,3,"Phase, physiology (people shared between training and test)",svr,580.5006,31
+16,4,"Phase, physiology (people shared between training and test)",svr,528.8795,31
+16,0,"Phase, physiology (people shared between training and test)",forest,587.9578,31
+16,1,"Phase, physiology (people shared between training and test)",forest,564.9214,31
+16,2,"Phase, physiology (people shared between training and test)",forest,474.7527,31
+16,3,"Phase, physiology (people shared between training and test)",forest,649.2594,31
+16,4,"Phase, physiology (people shared between training and test)",forest,561.7697,31
+16,0,"Phase, physiology (people shared between training and test)",boost,502.5482,31
+16,1,"Phase, physiology (people shared between training and test)",boost,467.8195,31
+16,2,"Phase, physiology (people shared between training and test)",boost,461.0799,31
+16,3,"Phase, physiology (people shared between training and test)",boost,552.9161,31
+16,4,"Phase, physiology (people shared between training and test)",boost,530.0019,31
+17,0,Phase,median,382.2,33
+17,1,Phase,median,390.5,33
+17,2,Phase,median,699.4,29
+17,3,Phase,median,634.6,30
+17,4,Phase,median,506.9,30
+17,0,Phase,ridge,453.2194,33
+17,1,Phase,ridge,444.5906,33
+17,2,Phase,ridge,711.6917,29
+17,3,Phase,ridge,597.153,30
+17,4,Phase,ridge,606.2481,30
+17,0,Phase,svr,382.9987,33
+17,1,Phase,svr,391.6119,33
+17,2,Phase,svr,696.6015,29
+17,3,Phase,svr,634.4012,30
+17,4,Phase,svr,507.3016,30
+17,0,Phase,forest,450.3017,33
+17,1,Phase,forest,443.9305,33
+17,2,Phase,forest,713.0912,29
+17,3,Phase,forest,598.1508,30
+17,4,Phase,forest,602.7156,30
+17,0,Phase,boost,382.2005,33
+17,1,Phase,boost,390.5008,33
+17,2,Phase,boost,697.6943,29
+17,3,Phase,boost,632.7579,30
+17,4,Phase,boost,510.2752,30
+17,0,"Phase, physiology",median,421.86,33
+17,1,"Phase, physiology",median,482.7998,33
+17,2,"Phase, physiology",median,690.3624,29
+17,3,"Phase, physiology",median,645.0784,30
+17,4,"Phase, physiology",median,561.3809,30
+17,0,"Phase, physiology",ridge,466.0015,33
+17,1,"Phase, physiology",ridge,453.2617,33
+17,2,"Phase, physiology",ridge,714.4187,29
+17,3,"Phase, physiology",ridge,622.1227,30
+17,4,"Phase, physiology",ridge,620.1294,30
+17,0,"Phase, physiology",svr,379.1367,33
+17,1,"Phase, physiology",svr,411.0507,33
+17,2,"Phase, physiology",svr,676.2048,29
+17,3,"Phase, physiology",svr,589.6497,30
+17,4,"Phase, physiology",svr,574.0107,30
+17,0,"Phase, physiology",forest,493.9217,33
+17,1,"Phase, physiology",forest,534.4002,33
+17,2,"Phase, physiology",forest,755.4795,29
+17,3,"Phase, physiology",forest,584.4105,30
+17,4,"Phase, physiology",forest,645.5117,30
+17,0,"Phase, physiology",boost,439.1986,33
+17,1,"Phase, physiology",boost,426.0931,33
+17,2,"Phase, physiology",boost,707.9001,29
+17,3,"Phase, physiology",boost,521.0871,30
+17,4,"Phase, physiology",boost,661.2588,30
+17,0,"Phase, answer",median,202.3946,33
+17,1,"Phase, answer",median,302.6849,33
+17,2,"Phase, answer",median,362.0027,29
+17,3,"Phase, answer",median,332.0537,30
+17,4,"Phase, answer",median,265.6788,30
+17,0,"Phase, answer",ridge,214.7064,33
+17,1,"Phase, answer",ridge,304.8473,33
+17,2,"Phase, answer",ridge,394.5712,29
+17,3,"Phase, answer",ridge,311.7888,30
+17,4,"Phase, answer",ridge,287.53,30
+17,0,"Phase, answer",svr,235.2545,33
+17,1,"Phase, answer",svr,300.8299,33
+17,2,"Phase, answer",svr,400.2999,29
+17,3,"Phase, answer",svr,344.7964,30
+17,4,"Phase, answer",svr,299.8296,30
+17,0,"Phase, answer",forest,236.8431,33
+17,1,"Phase, answer",forest,357.506,33
+17,2,"Phase, answer",forest,323.3863,29
+17,3,"Phase, answer",forest,363.2347,30
+17,4,"Phase, answer",forest,287.6958,30
+17,0,"Phase, answer",boost,219.036,33
+17,1,"Phase, answer",boost,361.507,33
+17,2,"Phase, answer",boost,287.3971,29
+17,3,"Phase, answer",boost,375.339,30
+17,4,"Phase, answer",boost,259.6837,30
+17,0,"Phase, answer, physiology",median,221.4607,33
+17,1,"Phase, answer, physiology",median,317.1298,33
+17,2,"Phase, answer, physiology",median,379.2171,29
+17,3,"Phase, answer, physiology",median,351.6069,30
+17,4,"Phase, answer, physiology",median,280.4064,30
+17,0,"Phase, answer, physiology",ridge,219.9499,33
+17,1,"Phase, answer, physiology",ridge,344.6064,33
+17,2,"Phase, answer, physiology",ridge,384.5102,29
+17,3,"Phase, answer, physiology",ridge,326.655,30
+17,4,"Phase, answer, physiology",ridge,287.8336,30
+17,0,"Phase, answer, physiology",svr,237.1642,33
+17,1,"Phase, answer, physiology",svr,364.0303,33
+17,2,"Phase, answer, physiology",svr,469.6611,29
+17,3,"Phase, answer, physiology",svr,350.1931,30
+17,4,"Phase, answer, physiology",svr,333.1358,30
+17,0,"Phase, answer, physiology",forest,238.1129,33
+17,1,"Phase, answer, physiology",forest,353.8857,33
+17,2,"Phase, answer, physiology",forest,335.5937,29
+17,3,"Phase, answer, physiology",forest,350.4024,30
+17,4,"Phase, answer, physiology",forest,291.7455,30
+17,0,"Phase, answer, physiology",boost,173.3639,33
+17,1,"Phase, answer, physiology",boost,383.4853,33
+17,2,"Phase, answer, physiology",boost,360.9134,29
+17,3,"Phase, answer, physiology",boost,335.6828,30
+17,4,"Phase, answer, physiology",boost,296.4533,30
+17,0,"Phase, physiology (people shared between training and test)",median,768.3357,31
+17,1,"Phase, physiology (people shared between training and test)",median,613.1808,31
+17,2,"Phase, physiology (people shared between training and test)",median,499.5006,31
+17,3,"Phase, physiology (people shared between training and test)",median,478.2839,31
+17,4,"Phase, physiology (people shared between training and test)",median,472.9481,31
+17,0,"Phase, physiology (people shared between training and test)",ridge,691.8753,31
+17,1,"Phase, physiology (people shared between training and test)",ridge,650.0785,31
+17,2,"Phase, physiology (people shared between training and test)",ridge,509.2567,31
+17,3,"Phase, physiology (people shared between training and test)",ridge,547.7774,31
+17,4,"Phase, physiology (people shared between training and test)",ridge,548.3772,31
+17,0,"Phase, physiology (people shared between training and test)",svr,711.3324,31
+17,1,"Phase, physiology (people shared between training and test)",svr,598.1807,31
+17,2,"Phase, physiology (people shared between training and test)",svr,475.7677,31
+17,3,"Phase, physiology (people shared between training and test)",svr,486.0319,31
+17,4,"Phase, physiology (people shared between training and test)",svr,390.9985,31
+17,0,"Phase, physiology (people shared between training and test)",forest,676.9464,31
+17,1,"Phase, physiology (people shared between training and test)",forest,561.5632,31
+17,2,"Phase, physiology (people shared between training and test)",forest,547.0374,31
+17,3,"Phase, physiology (people shared between training and test)",forest,491.2347,31
+17,4,"Phase, physiology (people shared between training and test)",forest,567.3725,31
+17,0,"Phase, physiology (people shared between training and test)",boost,656.9162,31
+17,1,"Phase, physiology (people shared between training and test)",boost,501.2834,31
+17,2,"Phase, physiology (people shared between training and test)",boost,454.6331,31
+17,3,"Phase, physiology (people shared between training and test)",boost,510.3206,31
+17,4,"Phase, physiology (people shared between training and test)",boost,486.322,31
+18,0,Phase,median,606.9,33
+18,1,Phase,median,426.7,33
+18,2,Phase,median,568.7,30
+18,3,Phase,median,554.1,30
+18,4,Phase,median,485.9,29
+18,0,Phase,ridge,660.9649,33
+18,1,Phase,ridge,604.7012,33
+18,2,Phase,ridge,553.3503,30
+18,3,Phase,ridge,489.1123,30
+18,4,Phase,ridge,527.8246,29
+18,0,Phase,svr,605.0993,33
+18,1,Phase,svr,430.4005,33
+18,2,Phase,svr,568.5026,30
+18,3,Phase,svr,554.3004,30
+18,4,Phase,svr,484.4992,29
+18,0,Phase,forest,660.0288,33
+18,1,Phase,forest,603.3353,33
+18,2,Phase,forest,552.0032,30
+18,3,Phase,forest,486.0472,30
+18,4,Phase,forest,529.6079,29
+18,0,Phase,boost,606.0495,33
+18,1,Phase,boost,428.7993,33
+18,2,Phase,boost,568.5674,30
+18,3,Phase,boost,553.9672,30
+18,4,Phase,boost,484.9579,29
+18,0,"Phase, physiology",median,691.4922,33
+18,1,"Phase, physiology",median,460.5856,33
+18,2,"Phase, physiology",median,595.7415,30
+18,3,"Phase, physiology",median,560.3636,30
+18,4,"Phase, physiology",median,664.609,29
+18,0,"Phase, physiology",ridge,704.6507,33
+18,1,"Phase, physiology",ridge,587.6299,33
+18,2,"Phase, physiology",ridge,563.0993,30
+18,3,"Phase, physiology",ridge,494.6037,30
+18,4,"Phase, physiology",ridge,682.0075,29
+18,0,"Phase, physiology",svr,624.1604,33
+18,1,"Phase, physiology",svr,434.2009,33
+18,2,"Phase, physiology",svr,562.1895,30
+18,3,"Phase, physiology",svr,580.0956,30
+18,4,"Phase, physiology",svr,510.7761,29
+18,0,"Phase, physiology",forest,742.627,33
+18,1,"Phase, physiology",forest,540.5987,33
+18,2,"Phase, physiology",forest,631.2723,30
+18,3,"Phase, physiology",forest,508.1351,30
+18,4,"Phase, physiology",forest,705.971,29
+18,0,"Phase, physiology",boost,673.8504,33
+18,1,"Phase, physiology",boost,499.3581,33
+18,2,"Phase, physiology",boost,556.6788,30
+18,3,"Phase, physiology",boost,552.3343,30
+18,4,"Phase, physiology",boost,565.3865,29
+18,0,"Phase, answer",median,346.1117,33
+18,1,"Phase, answer",median,158.1258,33
+18,2,"Phase, answer",median,317.9846,30
+18,3,"Phase, answer",median,322.7846,30
+18,4,"Phase, answer",median,348.9494,29
+18,0,"Phase, answer",ridge,345.5419,33
+18,1,"Phase, answer",ridge,217.4106,33
+18,2,"Phase, answer",ridge,299.7686,30
+18,3,"Phase, answer",ridge,323.7914,30
+18,4,"Phase, answer",ridge,356.4804,29
+18,0,"Phase, answer",svr,318.5482,33
+18,1,"Phase, answer",svr,171.5122,33
+18,2,"Phase, answer",svr,320.5314,30
+18,3,"Phase, answer",svr,339.1653,30
+18,4,"Phase, answer",svr,360.8722,29
+18,0,"Phase, answer",forest,291.6065,33
+18,1,"Phase, answer",forest,246.8868,33
+18,2,"Phase, answer",forest,267.7876,30
+18,3,"Phase, answer",forest,341.0011,30
+18,4,"Phase, answer",forest,354.0926,29
+18,0,"Phase, answer",boost,222.9127,33
+18,1,"Phase, answer",boost,216.7294,33
+18,2,"Phase, answer",boost,284.3407,30
+18,3,"Phase, answer",boost,371.4035,30
+18,4,"Phase, answer",boost,415.9386,29
+18,0,"Phase, answer, physiology",median,379.1094,33
+18,1,"Phase, answer, physiology",median,174.7359,33
+18,2,"Phase, answer, physiology",median,332.8711,30
+18,3,"Phase, answer, physiology",median,335.5708,30
+18,4,"Phase, answer, physiology",median,370.8386,29
+18,0,"Phase, answer, physiology",ridge,375.2895,33
+18,1,"Phase, answer, physiology",ridge,222.4388,33
+18,2,"Phase, answer, physiology",ridge,310.7802,30
+18,3,"Phase, answer, physiology",ridge,350.1382,30
+18,4,"Phase, answer, physiology",ridge,398.0414,29
+18,0,"Phase, answer, physiology",svr,432.6345,33
+18,1,"Phase, answer, physiology",svr,202.6154,33
+18,2,"Phase, answer, physiology",svr,351.2341,30
+18,3,"Phase, answer, physiology",svr,403.2107,30
+18,4,"Phase, answer, physiology",svr,390.896,29
+18,0,"Phase, answer, physiology",forest,294.1504,33
+18,1,"Phase, answer, physiology",forest,227.2005,33
+18,2,"Phase, answer, physiology",forest,303.577,30
+18,3,"Phase, answer, physiology",forest,364.3027,30
+18,4,"Phase, answer, physiology",forest,356.6883,29
+18,0,"Phase, answer, physiology",boost,341.332,33
+18,1,"Phase, answer, physiology",boost,218.2173,33
+18,2,"Phase, answer, physiology",boost,341.9149,30
+18,3,"Phase, answer, physiology",boost,365.1117,30
+18,4,"Phase, answer, physiology",boost,365.6051,29
+18,0,"Phase, physiology (people shared between training and test)",median,563.5724,31
+18,1,"Phase, physiology (people shared between training and test)",median,592.2232,31
+18,2,"Phase, physiology (people shared between training and test)",median,484.1681,31
+18,3,"Phase, physiology (people shared between training and test)",median,631.5466,31
+18,4,"Phase, physiology (people shared between training and test)",median,434.4015,31
+18,0,"Phase, physiology (people shared between training and test)",ridge,556.5178,31
+18,1,"Phase, physiology (people shared between training and test)",ridge,637.134,31
+18,2,"Phase, physiology (people shared between training and test)",ridge,525.3161,31
+18,3,"Phase, physiology (people shared between training and test)",ridge,663.6821,31
+18,4,"Phase, physiology (people shared between training and test)",ridge,500.8706,31
+18,0,"Phase, physiology (people shared between training and test)",svr,492.2723,31
+18,1,"Phase, physiology (people shared between training and test)",svr,586.8458,31
+18,2,"Phase, physiology (people shared between training and test)",svr,387.1717,31
+18,3,"Phase, physiology (people shared between training and test)",svr,620.3039,31
+18,4,"Phase, physiology (people shared between training and test)",svr,426.244,31
+18,0,"Phase, physiology (people shared between training and test)",forest,495.14,31
+18,1,"Phase, physiology (people shared between training and test)",forest,636.8588,31
+18,2,"Phase, physiology (people shared between training and test)",forest,544.1899,31
+18,3,"Phase, physiology (people shared between training and test)",forest,664.1799,31
+18,4,"Phase, physiology (people shared between training and test)",forest,465.8645,31
+18,0,"Phase, physiology (people shared between training and test)",boost,427.0819,31
+18,1,"Phase, physiology (people shared between training and test)",boost,586.8018,31
+18,2,"Phase, physiology (people shared between training and test)",boost,401.5522,31
+18,3,"Phase, physiology (people shared between training and test)",boost,631.0672,31
+18,4,"Phase, physiology (people shared between training and test)",boost,395.3677,31
+19,0,Phase,median,617.0,33
+19,1,Phase,median,610.9,33
+19,2,Phase,median,497.0,30
+19,3,Phase,median,251.7,30
+19,4,Phase,median,608.8,29
+19,0,Phase,ridge,664.2728,33
+19,1,Phase,ridge,600.2327,33
+19,2,Phase,ridge,533.3241,30
+19,3,Phase,ridge,353.4555,30
+19,4,Phase,ridge,641.2978,29
+19,0,Phase,svr,617.4,33
+19,1,Phase,svr,610.7998,33
+19,2,Phase,svr,497.2,30
+19,3,Phase,svr,251.6989,30
+19,4,Phase,svr,606.9994,29
+19,0,Phase,forest,663.6466,33
+19,1,Phase,forest,600.0552,33
+19,2,Phase,forest,531.6912,30
+19,3,Phase,forest,353.3682,30
+19,4,Phase,forest,641.4067,29
+19,0,Phase,boost,617.0008,33
+19,1,Phase,boost,611.7498,33
+19,2,Phase,boost,496.8874,30
+19,3,Phase,boost,251.9003,30
+19,4,Phase,boost,607.2597,29
+19,0,"Phase, physiology",median,612.3318,33
+19,1,"Phase, physiology",median,654.4948,33
+19,2,"Phase, physiology",median,513.7387,30
+19,3,"Phase, physiology",median,371.2638,30
+19,4,"Phase, physiology",median,639.9053,29
+19,0,"Phase, physiology",ridge,658.2121,33
+19,1,"Phase, physiology",ridge,618.0808,33
+19,2,"Phase, physiology",ridge,552.8485,30
+19,3,"Phase, physiology",ridge,404.3052,30
+19,4,"Phase, physiology",ridge,675.0888,29
+19,0,"Phase, physiology",svr,555.5446,33
+19,1,"Phase, physiology",svr,603.4056,33
+19,2,"Phase, physiology",svr,459.3112,30
+19,3,"Phase, physiology",svr,443.1624,30
+19,4,"Phase, physiology",svr,633.506,29
+19,0,"Phase, physiology",forest,730.6884,33
+19,1,"Phase, physiology",forest,676.3566,33
+19,2,"Phase, physiology",forest,498.7662,30
+19,3,"Phase, physiology",forest,469.1288,30
+19,4,"Phase, physiology",forest,649.6961,29
+19,0,"Phase, physiology",boost,643.1015,33
+19,1,"Phase, physiology",boost,615.265,33
+19,2,"Phase, physiology",boost,444.626,30
+19,3,"Phase, physiology",boost,498.3699,30
+19,4,"Phase, physiology",boost,596.9811,29
+19,0,"Phase, answer",median,337.5092,33
+19,1,"Phase, answer",median,296.5891,33
+19,2,"Phase, answer",median,253.5852,30
+19,3,"Phase, answer",median,198.0201,30
+19,4,"Phase, answer",median,403.5401,29
+19,0,"Phase, answer",ridge,350.4936,33
+19,1,"Phase, answer",ridge,296.3241,33
+19,2,"Phase, answer",ridge,278.6741,30
+19,3,"Phase, answer",ridge,207.4856,30
+19,4,"Phase, answer",ridge,413.308,29
+19,0,"Phase, answer",svr,249.8819,33
+19,1,"Phase, answer",svr,302.4416,33
+19,2,"Phase, answer",svr,301.4939,30
+19,3,"Phase, answer",svr,209.3804,30
+19,4,"Phase, answer",svr,433.7822,29
+19,0,"Phase, answer",forest,300.0565,33
+19,1,"Phase, answer",forest,266.4506,33
+19,2,"Phase, answer",forest,289.2215,30
+19,3,"Phase, answer",forest,294.2336,30
+19,4,"Phase, answer",forest,397.5108,29
+19,0,"Phase, answer",boost,292.6509,33
+19,1,"Phase, answer",boost,281.3114,33
+19,2,"Phase, answer",boost,316.3733,30
+19,3,"Phase, answer",boost,261.2242,30
+19,4,"Phase, answer",boost,411.1592,29
+19,0,"Phase, answer, physiology",median,379.258,33
+19,1,"Phase, answer, physiology",median,324.1128,33
+19,2,"Phase, answer, physiology",median,264.1004,30
+19,3,"Phase, answer, physiology",median,198.8181,30
+19,4,"Phase, answer, physiology",median,432.9929,29
+19,0,"Phase, answer, physiology",ridge,331.668,33
+19,1,"Phase, answer, physiology",ridge,348.2485,33
+19,2,"Phase, answer, physiology",ridge,302.6663,30
+19,3,"Phase, answer, physiology",ridge,261.3651,30
+19,4,"Phase, answer, physiology",ridge,422.6644,29
+19,0,"Phase, answer, physiology",svr,345.146,33
+19,1,"Phase, answer, physiology",svr,422.4654,33
+19,2,"Phase, answer, physiology",svr,303.9211,30
+19,3,"Phase, answer, physiology",svr,241.7837,30
+19,4,"Phase, answer, physiology",svr,471.2213,29
+19,0,"Phase, answer, physiology",forest,299.8075,33
+19,1,"Phase, answer, physiology",forest,300.1333,33
+19,2,"Phase, answer, physiology",forest,321.848,30
+19,3,"Phase, answer, physiology",forest,249.9024,30
+19,4,"Phase, answer, physiology",forest,434.6052,29
+19,0,"Phase, answer, physiology",boost,200.701,33
+19,1,"Phase, answer, physiology",boost,381.6214,33
+19,2,"Phase, answer, physiology",boost,339.2057,30
+19,3,"Phase, answer, physiology",boost,276.7947,30
+19,4,"Phase, answer, physiology",boost,445.7336,29
+19,0,"Phase, physiology (people shared between training and test)",median,677.3347,31
+19,1,"Phase, physiology (people shared between training and test)",median,493.2439,31
+19,2,"Phase, physiology (people shared between training and test)",median,493.8924,31
+19,3,"Phase, physiology (people shared between training and test)",median,555.3053,31
+19,4,"Phase, physiology (people shared between training and test)",median,553.0587,31
+19,0,"Phase, physiology (people shared between training and test)",ridge,679.4554,31
+19,1,"Phase, physiology (people shared between training and test)",ridge,513.097,31
+19,2,"Phase, physiology (people shared between training and test)",ridge,493.0453,31
+19,3,"Phase, physiology (people shared between training and test)",ridge,560.454,31
+19,4,"Phase, physiology (people shared between training and test)",ridge,587.9055,31
+19,0,"Phase, physiology (people shared between training and test)",svr,662.9104,31
+19,1,"Phase, physiology (people shared between training and test)",svr,458.526,31
+19,2,"Phase, physiology (people shared between training and test)",svr,459.9781,31
+19,3,"Phase, physiology (people shared between training and test)",svr,494.4994,31
+19,4,"Phase, physiology (people shared between training and test)",svr,545.3748,31
+19,0,"Phase, physiology (people shared between training and test)",forest,637.9647,31
+19,1,"Phase, physiology (people shared between training and test)",forest,649.9236,31
+19,2,"Phase, physiology (people shared between training and test)",forest,532.8707,31
+19,3,"Phase, physiology (people shared between training and test)",forest,504.8903,31
+19,4,"Phase, physiology (people shared between training and test)",forest,545.1269,31
+19,0,"Phase, physiology (people shared between training and test)",boost,579.8284,31
+19,1,"Phase, physiology (people shared between training and test)",boost,430.7635,31
+19,2,"Phase, physiology (people shared between training and test)",boost,432.1444,31
+19,3,"Phase, physiology (people shared between training and test)",boost,437.0998,31
+19,4,"Phase, physiology (people shared between training and test)",boost,537.6697,31

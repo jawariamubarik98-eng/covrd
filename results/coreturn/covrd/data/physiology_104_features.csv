@@ -1,0 +1,8 @@
+comparison,MAE,comparison_MAE,gain,ci_low,ci_high
+Phase 2 answer over the median,14.5322,24.9269,10.3947,5.9978,15.2417
+Physiology (ridge) over the median,28.299,24.9269,-3.3721,-6.5566,-0.1838
+Phase 2 answer over physiology (ridge),14.5322,28.299,13.7669,9.3715,18.2121
+Physiology (ridge) added to the Phase 2 answer,16.4365,14.5322,-1.9043,-3.5833,-0.196
+Physiology (random forest) over the median,31.1747,24.9269,-6.2478,-11.6336,-0.8454
+Phase 2 answer over physiology (random forest),14.5322,31.1747,16.6425,10.8496,22.1948
+Physiology (random forest) added to the Phase 2 answer,17.1086,14.5322,-2.5764,-5.3724,0.2192

@@ -1,0 +1,4 @@
+comparison,MAE,comparison_MAE,gain,ci_low,ci_high
+Traits over the median,28.1233,25.5717,-2.5516,-5.1443,0.1244
+Phase 2 answer over traits,15.7496,28.1233,12.3736,8.0576,16.7967
+Traits added to the Phase 2 answer,16.8334,15.7496,-1.0838,-2.7769,0.6954
