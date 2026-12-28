@@ -1,0 +1,15 @@
+network,description,modalities,people,phases,MAE,RMSE,R2,mean_participant_MAE,MAE_ci_low,MAE_ci_high
+Reference,Phase median,none,53,206,14.6772,22.6313,0.1114,14.8624,,
+N3_gru_gated_attention,"All, GRU, gated fusion, attention",eeg+hrv+respiration,53,206,16.5643,26.004,-0.1731,16.7584,13.2047,20.3935
+N2_gated_attention,"All, CNN, gated fusion, attention",eeg+hrv+respiration,53,206,16.7345,26.2833,-0.1985,16.9647,13.2792,20.5467
+N3_tcn_gated_attention,"All, TCN, gated fusion, attention",eeg+hrv+respiration,53,206,16.8382,26.1177,-0.1834,17.0752,13.4509,20.5376
+N4_no_respiration,Without respiration,eeg+hrv,53,206,16.8827,26.2404,-0.1946,17.096,13.5022,20.5508
+N3_aggregate_early_fusion,"All, phase averages, early fusion",eeg+hrv+respiration,53,206,16.9144,25.9364,-0.167,17.1287,13.552,20.5661
+N2_gated_mean,"All, CNN, gated fusion, mean pooling",eeg+hrv+respiration,53,206,16.9814,26.1485,-0.1862,17.2034,13.6919,20.7103
+N1_hrv_cnn,"HRV only, CNN",hrv,53,206,17.105,25.8362,-0.158,17.2756,13.9223,20.5457
+N4_no_hrv,Without HRV,eeg+respiration,53,206,17.1187,26.3831,-0.2076,17.3366,13.7304,20.871
+N4_no_eeg,Without EEG,hrv+respiration,53,206,17.1735,26.5366,-0.2217,17.3492,13.7255,21.1223
+N1_eeg_cnn,"EEG only, CNN",eeg,53,206,17.2559,26.5016,-0.2185,17.4984,13.9405,20.9686
+N1_respiration_cnn,"Respiration only, CNN",respiration,53,206,17.3284,26.817,-0.2476,17.5268,13.781,21.148
+N2_concat_mean,"All, CNN, concatenation, mean pooling",eeg+hrv+respiration,53,206,17.3549,26.3657,-0.206,17.522,14.0121,21.122
+N2_concat_attention,"All, CNN, concatenation, attention",eeg+hrv+respiration,53,206,17.4151,26.2894,-0.199,17.5783,14.1171,21.0006
