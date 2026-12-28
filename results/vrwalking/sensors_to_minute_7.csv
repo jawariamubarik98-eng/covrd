@@ -1,0 +1,4 @@
+comparison,MAE,comparison_MAE,gain,ci_low,ci_high
+Sensors over the median,1.5877,1.4167,-0.1711,-0.5491,0.2053
+Answer over sensors,0.5729,1.5877,1.0148,0.6379,1.3832
+Sensors added to the answer,0.6388,0.5729,-0.0659,-0.1448,0.0147
