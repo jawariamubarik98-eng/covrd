@@ -1,0 +1,37 @@
+\documentclass[border=1pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=48mm,height=42mm,scale only axis,xmin=8.5,xmax=20.5,ymin=.4,ymax=4.6,y dir=reverse,axis y line=none,xmajorgrids,xtick={9,11,13,15,17,19},xlabel={MAE for new participants (points)}]
+\fill[phy!14] (axis cs:17.20,0.6) rectangle (axis cs:19.95,1.4);\node[anchor=east,font=\lab] at ([xshift=-1.5mm]axis cs:8.5,1) {Phase + physiology};
+\addplot[only marks,mark=*,mark size=2pt,phy,mark options={fill=phy,draw=phy}] coordinates {(18.81,0.72)};
+\addplot[only marks,mark=square*,mark size=2pt,phy,mark options={fill=phy,draw=phy}] coordinates {(19.24,0.86)};
+\addplot[only marks,mark=triangle*,mark size=2pt,phy,mark options={fill=phy,draw=phy}] coordinates {(17.45,1.00)};
+\addplot[only marks,mark=diamond*,mark size=2pt,phy,mark options={fill=phy,draw=phy}] coordinates {(19.70,1.14)};
+\addplot[only marks,mark=pentagon*,mark size=2pt,phy,mark options={fill=phy,draw=phy}] coordinates {(18.64,1.28)};
+\fill[ctx!14] (axis cs:16.77,1.6) rectangle (axis cs:18.55,2.4);\node[anchor=east,font=\lab] at ([xshift=-1.5mm]axis cs:8.5,2) {Phase only};
+\addplot[only marks,mark=*,mark size=2pt,ctx,mark options={fill=ctx,draw=ctx}] coordinates {(17.02,1.72)};
+\addplot[only marks,mark=square*,mark size=2pt,ctx,mark options={fill=ctx,draw=ctx}] coordinates {(18.30,1.86)};
+\addplot[only marks,mark=triangle*,mark size=2pt,ctx,mark options={fill=ctx,draw=ctx}] coordinates {(17.03,2.00)};
+\addplot[only marks,mark=diamond*,mark size=2pt,ctx,mark options={fill=ctx,draw=ctx}] coordinates {(18.30,2.14)};
+\addplot[only marks,mark=pentagon*,mark size=2pt,ctx,mark options={fill=ctx,draw=ctx}] coordinates {(17.03,2.28)};
+\fill[rat!14] (axis cs:9.85,2.6) rectangle (axis cs:11.76,3.4);\node[anchor=east,font=\lab] at ([xshift=-1.5mm]axis cs:8.5,3) {Phase + answer + physiology};
+\addplot[only marks,mark=*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(10.10,2.72)};
+\addplot[only marks,mark=square*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(10.35,2.86)};
+\addplot[only marks,mark=triangle*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(11.51,3.00)};
+\addplot[only marks,mark=diamond*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(10.28,3.14)};
+\addplot[only marks,mark=pentagon*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(10.49,3.28)};
+\fill[rat!14] (axis cs:9.44,3.6) rectangle (axis cs:10.36,4.4);\node[anchor=east,font=\lab] at ([xshift=-1.5mm]axis cs:8.5,4) {Phase + answer};
+\addplot[only marks,mark=*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(9.69,3.72)};
+\addplot[only marks,mark=square*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(9.86,3.86)};
+\addplot[only marks,mark=triangle*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(10.04,4.00)};
+\addplot[only marks,mark=diamond*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(10.11,4.14)};
+\addplot[only marks,mark=pentagon*,mark size=2pt,rat,mark options={fill=rat,draw=rat}] coordinates {(9.98,4.28)};
+\end{axis}
+\draw plot[only marks,mark=*,mark size=1.9pt,mark options={fill=ink,draw=ink}] coordinates {(-24mm,-13.5mm)};\node[anchor=west,font=\sml] at (-22.8mm,-13.5mm) {median line};
+\draw plot[only marks,mark=square*,mark size=1.9pt,mark options={fill=ink,draw=ink}] coordinates {(3mm,-13.5mm)};\node[anchor=west,font=\sml] at (4.2mm,-13.5mm) {ridge};
+\draw plot[only marks,mark=triangle*,mark size=1.9pt,mark options={fill=ink,draw=ink}] coordinates {(30mm,-13.5mm)};\node[anchor=west,font=\sml] at (31.2mm,-13.5mm) {support vector};
+\draw plot[only marks,mark=diamond*,mark size=1.9pt,mark options={fill=ink,draw=ink}] coordinates {(-24mm,-17.5mm)};\node[anchor=west,font=\sml] at (-22.8mm,-17.5mm) {random forest};
+\draw plot[only marks,mark=pentagon*,mark size=1.9pt,mark options={fill=ink,draw=ink}] coordinates {(3mm,-17.5mm)};\node[anchor=west,font=\sml] at (4.2mm,-17.5mm) {boosting};
+\end{tikzpicture}
+\end{document}

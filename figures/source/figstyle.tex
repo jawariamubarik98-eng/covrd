@@ -1,0 +1,33 @@
+% Shared style for the figures. Two-column width 7.0 in, one-column width 3.375 in.
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepgfplotslibrary{groupplots,fillbetween}
+\usetikzlibrary{shapes.gates.logic.US,arrows.meta,positioning,calc,shapes.geometric,shapes.misc,fit,backgrounds,patterns,decorations.pathreplacing}
+\definecolor{ink}{HTML}{000000}
+\definecolor{ctx}{HTML}{5F6B73}
+\definecolor{rat}{HTML}{1B5E9E}
+\definecolor{phy}{HTML}{B5541C}
+\definecolor{mis}{HTML}{A3195B}
+\definecolor{ctxl}{HTML}{ECEFF1}
+\definecolor{ratl}{HTML}{DDE9F5}
+\definecolor{phyl}{HTML}{F8E6DB}
+\definecolor{gridc}{HTML}{DDE2E6}
+\color{ink}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+% All lettering is black. Panel titles are 8 pt and everything else is 7 pt at the printed size.
+\newcommand{\lab}{\fontsize{7}{8.4}\selectfont}
+\newcommand{\sml}{\fontsize{7}{8.4}\selectfont}
+\newcommand{\hdr}{\fontsize{8}{9.6}\selectfont\bfseries}
+\newcommand{\m}{\textminus}
+\pgfkeys{/pgf/number format/assume math mode=true}
+\tikzset{every picture/.style={font=\lab,text=ink,line cap=round,line join=round},
+  box/.style={draw=#1,fill=#1!7,line width=.6pt,rounded corners=2pt,align=left,inner sep=4pt},box/.default=ctx,
+  flow/.style={-{Stealth[length=4.5pt,width=3.8pt]},line width=.7pt,draw=ink!70}}
+\pgfplotsset{every axis/.append style={axis line style={ink!70,line width=.5pt},tick style={ink!70,line width=.4pt},major tick length=2.5pt,
+    tick align=outside,tick label style={font=\sml},label style={font=\lab},title style={font=\hdr,yshift=-3pt},
+    grid style={gridc,line width=.35pt},axis x line*=bottom,axis y line*=left,clip=false}}

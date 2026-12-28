@@ -1,0 +1,15 @@
+\documentclass[border=1pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=62mm,height=36mm,scale only axis,xmin=0,xmax=52,ymin=5,ymax=32,xtick={4,10,20,30,40,50},ytick={10,15,20,25,30},xlabel={Participants used to fit the line},ylabel={MAE for the Phase 4 score},ymajorgrids]
+\addplot[draw=none,name path=u,forget plot] coordinates {(4,26.77) (6,24.51) (8,21.49) (10,21.39) (15,20.74) (20,20.21) (30,19.59) (40,20.18) (50,19.18)};
+\addplot[draw=none,name path=l,forget plot] coordinates {(4,15.02) (6,13.94) (8,13.63) (10,13.57) (15,12.59) (20,12.93) (30,11.70) (40,11.16) (50,11.94)};
+\addplot[rat,opacity=.15,forget plot] fill between[of=u and l];
+\addplot[ctx,line width=1pt,mark=square*,mark size=1.5pt] coordinates {(4,29.70) (6,28.78) (8,28.15) (10,28.15) (15,27.11) (20,26.87) (30,25.20) (40,25.50) (50,26.22)};
+\addplot[rat,line width=1pt,mark=*,mark size=1.7pt] coordinates {(4,22.51) (6,20.07) (8,18.31) (10,17.77) (15,16.94) (20,16.65) (30,15.77) (40,15.77) (50,15.84)};
+\node[anchor=south east] at (axis cs:51,26.6) {\textbf{Median of the same people}};
+\node[anchor=north east] at (axis cs:51,10.4) {\textbf{Line from the Phase 2 answer}};
+\end{axis}
+\end{tikzpicture}
+\end{document}

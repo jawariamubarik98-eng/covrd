@@ -1,0 +1,95 @@
+\documentclass[border=1pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=17mm},height=50mm,scale only axis]
+\nextgroupplot[width=86mm,xmin=-4.2,xmax=6.8,ymin=0,ymax=106,ytick={0,25,50,75,100},xtick={-4,-2,0,2,4,6},xticklabels={\m4,\m2,0,2,4,6},xlabel={Gain in MAE over the phase median (points; right of zero is better)},ylabel={Redraws (of 200)},ymajorgrids,title={(a) Who is held out: 200 redraws of the folds}]
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-3.75,0) rectangle (axis cs:-3.50,3);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-3.50,0) rectangle (axis cs:-3.25,4);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-3.25,0) rectangle (axis cs:-3.00,9);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-3.00,0) rectangle (axis cs:-2.75,14);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-2.75,0) rectangle (axis cs:-2.50,20);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-2.50,0) rectangle (axis cs:-2.25,39);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-2.25,0) rectangle (axis cs:-2.00,50);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-2.00,0) rectangle (axis cs:-1.75,33);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-1.75,0) rectangle (axis cs:-1.50,23);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-1.50,0) rectangle (axis cs:-1.25,4);
+\fill[phy,opacity=.85,draw=white,line width=.3pt] (axis cs:-1.25,0) rectangle (axis cs:-1.00,1);
+\fill[ctx,opacity=.85,draw=white,line width=.3pt] (axis cs:-1.50,0) rectangle (axis cs:-1.25,1);
+\fill[ctx,opacity=.85,draw=white,line width=.3pt] (axis cs:-1.00,0) rectangle (axis cs:-0.75,2);
+\fill[ctx,opacity=.85,draw=white,line width=.3pt] (axis cs:-0.75,0) rectangle (axis cs:-0.50,4);
+\fill[ctx,opacity=.85,draw=white,line width=.3pt] (axis cs:-0.50,0) rectangle (axis cs:-0.25,33);
+\fill[ctx,opacity=.85,draw=white,line width=.3pt] (axis cs:-0.25,0) rectangle (axis cs:0.00,100);
+\fill[ctx,opacity=.85,draw=white,line width=.3pt] (axis cs:0.00,0) rectangle (axis cs:0.25,57);
+\fill[ctx,opacity=.85,draw=white,line width=.3pt] (axis cs:0.25,0) rectangle (axis cs:0.50,3);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:4.25,0) rectangle (axis cs:4.50,1);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:4.75,0) rectangle (axis cs:5.00,1);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:5.00,0) rectangle (axis cs:5.25,18);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:5.25,0) rectangle (axis cs:5.50,66);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:5.50,0) rectangle (axis cs:5.75,79);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:5.75,0) rectangle (axis cs:6.00,29);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:6.00,0) rectangle (axis cs:6.25,5);
+\fill[rat,opacity=.85,draw=white,line width=.3pt] (axis cs:6.25,0) rectangle (axis cs:6.50,1);
+\draw[ink!70,line width=.7pt] (axis cs:0,0)--(axis cs:0,106);
+\node[align=center] at (axis cs:-2.3,60) {\textbf{Physiological}\\{\sml \m 3.72 to \m 1.22}};
+\node[align=left,anchor=west] at (axis cs:0.5,88) {\textbf{Reliability-aware}\\{\sml \m 1.39 to 0.27}};
+\node[align=center] at (axis cs:4.1,60) {\textbf{Self-report}\\{\sml 4.49 to 6.31}};
+\nextgroupplot[width=62mm,xmin=0,xmax=53,ymin=-13,ymax=41,xtick={1,10,20,30,40,52},ytick={-10,0,10,20,30,40},yticklabels={\m10,0,10,20,30,40},xlabel={Participants, sorted},ylabel={Mean gain of the self-report (points)},ymajorgrids,title={(b) Who benefits: 38 of 52 participants}]
+\fill[rat] (axis cs:0.62,0) rectangle (axis cs:1.38,38.20);
+\fill[rat] (axis cs:1.62,0) rectangle (axis cs:2.38,37.12);
+\fill[rat] (axis cs:2.62,0) rectangle (axis cs:3.38,30.04);
+\fill[rat] (axis cs:3.62,0) rectangle (axis cs:4.38,28.04);
+\fill[rat] (axis cs:4.62,0) rectangle (axis cs:5.38,27.42);
+\fill[rat] (axis cs:5.62,0) rectangle (axis cs:6.38,22.24);
+\fill[rat] (axis cs:6.62,0) rectangle (axis cs:7.38,16.61);
+\fill[rat] (axis cs:7.62,0) rectangle (axis cs:8.379999999999999,15.30);
+\fill[rat] (axis cs:8.62,0) rectangle (axis cs:9.379999999999999,13.56);
+\fill[rat] (axis cs:9.62,0) rectangle (axis cs:10.379999999999999,13.24);
+\fill[rat] (axis cs:10.62,0) rectangle (axis cs:11.379999999999999,12.96);
+\fill[rat] (axis cs:11.62,0) rectangle (axis cs:12.379999999999999,12.26);
+\fill[rat] (axis cs:12.62,0) rectangle (axis cs:13.379999999999999,12.16);
+\fill[rat] (axis cs:13.62,0) rectangle (axis cs:14.379999999999999,11.66);
+\fill[rat] (axis cs:14.62,0) rectangle (axis cs:15.379999999999999,9.54);
+\fill[rat] (axis cs:15.62,0) rectangle (axis cs:16.38,9.53);
+\fill[rat] (axis cs:16.62,0) rectangle (axis cs:17.38,9.51);
+\fill[rat] (axis cs:17.62,0) rectangle (axis cs:18.38,9.45);
+\fill[rat] (axis cs:18.62,0) rectangle (axis cs:19.38,9.41);
+\fill[rat] (axis cs:19.62,0) rectangle (axis cs:20.38,9.38);
+\fill[rat] (axis cs:20.62,0) rectangle (axis cs:21.38,9.34);
+\fill[rat] (axis cs:21.62,0) rectangle (axis cs:22.38,8.07);
+\fill[rat] (axis cs:22.62,0) rectangle (axis cs:23.38,7.50);
+\fill[rat] (axis cs:23.62,0) rectangle (axis cs:24.38,7.17);
+\fill[rat] (axis cs:24.62,0) rectangle (axis cs:25.38,5.40);
+\fill[rat] (axis cs:25.62,0) rectangle (axis cs:26.38,5.27);
+\fill[rat] (axis cs:26.62,0) rectangle (axis cs:27.38,5.24);
+\fill[rat] (axis cs:27.62,0) rectangle (axis cs:28.38,4.55);
+\fill[rat] (axis cs:28.62,0) rectangle (axis cs:29.38,4.29);
+\fill[rat] (axis cs:29.62,0) rectangle (axis cs:30.38,3.73);
+\fill[rat] (axis cs:30.62,0) rectangle (axis cs:31.38,3.69);
+\fill[rat] (axis cs:31.62,0) rectangle (axis cs:32.38,3.69);
+\fill[rat] (axis cs:32.62,0) rectangle (axis cs:33.38,3.65);
+\fill[rat] (axis cs:33.62,0) rectangle (axis cs:34.38,2.53);
+\fill[rat] (axis cs:34.62,0) rectangle (axis cs:35.38,1.25);
+\fill[rat] (axis cs:35.62,0) rectangle (axis cs:36.38,0.67);
+\fill[rat] (axis cs:36.62,0) rectangle (axis cs:37.38,0.33);
+\fill[rat] (axis cs:37.62,0) rectangle (axis cs:38.38,0.03);
+\fill[mis] (axis cs:38.62,0) rectangle (axis cs:39.38,-0.12);
+\fill[mis] (axis cs:39.62,0) rectangle (axis cs:40.38,-0.49);
+\fill[mis] (axis cs:40.62,0) rectangle (axis cs:41.38,-0.57);
+\fill[mis] (axis cs:41.62,0) rectangle (axis cs:42.38,-1.35);
+\fill[mis] (axis cs:42.62,0) rectangle (axis cs:43.38,-1.62);
+\fill[mis] (axis cs:43.62,0) rectangle (axis cs:44.38,-2.44);
+\fill[mis] (axis cs:44.62,0) rectangle (axis cs:45.38,-2.95);
+\fill[mis] (axis cs:45.62,0) rectangle (axis cs:46.38,-3.14);
+\fill[mis] (axis cs:46.62,0) rectangle (axis cs:47.38,-3.42);
+\fill[mis] (axis cs:47.62,0) rectangle (axis cs:48.38,-3.66);
+\fill[mis] (axis cs:48.62,0) rectangle (axis cs:49.38,-4.77);
+\fill[mis] (axis cs:49.62,0) rectangle (axis cs:50.38,-5.42);
+\fill[mis] (axis cs:50.62,0) rectangle (axis cs:51.38,-5.49);
+\fill[mis] (axis cs:51.62,0) rectangle (axis cs:52.38,-10.49);
+\draw[ink!70,line width=.6pt] (axis cs:0,0)--(axis cs:53,0);
+\node[anchor=west] at (axis cs:15,17) {\textbf{38 more accurate}};
+\node[anchor=east] at (axis cs:37,-7) {\textbf{14 less accurate}};
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

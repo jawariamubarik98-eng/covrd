@@ -1,0 +1,47 @@
+\documentclass[border=1pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=9mm},width=62mm,height=43mm,scale only axis,axis y line=none,xmajorgrids,y dir=reverse,ymin=.3,ymax=7.7,xmin=-4.8,xmax=1.6,xtick={-4,-3,-2,-1,0,1},xticklabels={\m4,\m3,\m2,\m1,0,1}]
+\nextgroupplot[title={(a) Added to the driving phase},title style={at={(0,1.02)},anchor=south west}]\draw[ink!70,line width=.7pt] (axis cs:0,.3)--(axis cs:0,7.7);
+\draw[phy,line width=.9pt] (axis cs:-3.289,0.83)--(axis cs:-0.376,0.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-1.810,0.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.628,1.17)--(axis cs:-0.000,1.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=ctx}] coordinates {(-0.299,1.17)};
+\node[anchor=east] at ([xshift=-2mm]axis cs:-4.8,1) {EEG};
+\draw[phy,line width=.9pt] (axis cs:-2.850,1.83)--(axis cs:-0.009,1.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-1.419,1.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.870,2.17)--(axis cs:-0.037,2.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=ctx}] coordinates {(-0.400,2.17)};
+\node[anchor=east] at ([xshift=-2mm]axis cs:-4.8,2) {HRV};
+\draw[phy,line width=.9pt] (axis cs:-3.324,2.83)--(axis cs:-0.347,2.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-1.777,2.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.603,3.17)--(axis cs:0.245,3.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(-0.158,3.17)};
+\node[anchor=east] at ([xshift=-2mm]axis cs:-4.8,3) {Respiration};
+\draw[phy,line width=.9pt] (axis cs:-3.621,3.83)--(axis cs:-0.500,3.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-2.046,3.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.518,4.17)--(axis cs:0.234,4.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(-0.136,4.17)};
+\node[anchor=east] at ([xshift=-2mm]axis cs:-4.8,4) {EEG + HRV};
+\draw[phy,line width=.9pt] (axis cs:-4.045,4.83)--(axis cs:-0.786,4.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-2.393,4.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.764,5.17)--(axis cs:0.337,5.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(-0.182,5.17)};
+\node[anchor=east] at ([xshift=-2mm]axis cs:-4.8,5) {EEG + respiration};
+\draw[phy,line width=.9pt] (axis cs:-3.586,5.83)--(axis cs:-0.540,5.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-2.040,5.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.364,6.17)--(axis cs:0.360,6.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(0.003,6.17)};
+\node[anchor=east] at ([xshift=-2mm]axis cs:-4.8,6) {HRV + respiration};
+\draw[phy,line width=.9pt] (axis cs:-4.423,6.83)--(axis cs:-1.088,6.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-2.718,6.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.370,7.17)--(axis cs:0.587,7.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(0.119,7.17)};
+\node[anchor=east] at ([xshift=-2mm]axis cs:-4.8,7) {All three};
+\nextgroupplot[title={(b) Added to the person's own answer},title style={at={(0,1.02)},anchor=south west}]\draw[ink!70,line width=.7pt] (axis cs:0,.3)--(axis cs:0,7.7);
+\draw[phy,line width=.9pt] (axis cs:-1.116,0.83)--(axis cs:-0.167,0.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-0.615,0.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.110,1.17)--(axis cs:0.115,1.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(0.005,1.17)};
+\draw[phy,line width=.9pt] (axis cs:-1.006,1.83)--(axis cs:-0.124,1.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-0.552,1.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.280,2.17)--(axis cs:0.123,2.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(-0.036,2.17)};
+\draw[phy,line width=.9pt] (axis cs:-0.815,2.83)--(axis cs:0.005,2.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=white}] coordinates {(-0.396,2.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.003,3.17)--(axis cs:0.124,3.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(0.059,3.17)};
+\draw[phy,line width=.9pt] (axis cs:-1.324,3.83)--(axis cs:-0.321,3.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-0.799,3.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.046,4.17)--(axis cs:0.130,4.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(0.040,4.17)};
+\draw[phy,line width=.9pt] (axis cs:-1.165,4.83)--(axis cs:-0.193,4.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-0.646,4.83)};
+\draw[ctx,line width=.9pt] (axis cs:0.004,5.17)--(axis cs:0.162,5.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=ctx}] coordinates {(0.078,5.17)};
+\draw[phy,line width=.9pt] (axis cs:-1.087,5.83)--(axis cs:-0.163,5.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-0.609,5.83)};
+\draw[ctx,line width=.9pt] (axis cs:0.000,6.17)--(axis cs:0.039,6.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(0.014,6.17)};
+\draw[phy,line width=.9pt] (axis cs:-1.402,6.83)--(axis cs:-0.377,6.83);\addplot[only marks,mark=*,mark size=1.9pt,phy,mark options={line width=.8pt,fill=phy}] coordinates {(-0.866,6.83)};
+\draw[ctx,line width=.9pt] (axis cs:-0.012,7.17)--(axis cs:0.071,7.17);\addplot[only marks,mark=square*,mark size=1.6pt,ctx,mark options={line width=.8pt,fill=white}] coordinates {(0.027,7.17)};
+\end{groupplot}
+\node[anchor=north] at ([yshift=-5.5mm,xshift=4.5mm]group c1r1.south east) {Gain in MAE (points; right of zero is better)};
+\begin{scope}[shift={($(group c1r1.south west)+(16mm,-12.5mm)$)},font=\sml]\draw[phy,line width=.9pt] (-2.5mm,0)--(2.5mm,0);\fill[phy] (0,0) circle (1.9pt);\node[anchor=west] at (3.5mm,0) {correction always applied};\draw[ctx,line width=.9pt] (47.5mm,0)--(52.5mm,0);\fill[ctx] (50mm,0) +(-1.6pt,-1.6pt) rectangle +(1.6pt,1.6pt);\node[anchor=west] at (53.5mm,0) {used only when predicted to help};\end{scope}
+\end{tikzpicture}
+\end{document}
