@@ -1,0 +1,12 @@
+starting_point,signals_and_model,outcomes,MAE_without_signals,MAE_with_signals,gain,ci_low,ci_high
+Added to the context,"COVRD, 6 features, ridge",204,14.45,17.1684,-2.7184,-4.4227,-1.0878
+Added to the context,"COVRD, 6 features, gated",204,14.45,14.3312,0.1188,-0.3698,0.5865
+Added to the context,"COVRD, windows, best of 13 networks",206,14.6772,16.5643,-1.8871,,
+Added to the context,"VRWalking, wearable and tracking",32,1.4167,1.5877,-0.1711,-0.5491,0.2053
+Added to the person's own answer,"COVRD, 6 features, ridge",204,8.8383,9.7038,-0.8655,-1.4016,-0.3771
+Added to the person's own answer,"COVRD, 6 features, gated",204,8.8383,8.8113,0.027,-0.0116,0.0709
+Added to the person's own answer,"COVRD, 104 features, ridge",52,14.5322,16.4365,-1.9043,-3.5833,-0.196
+Added to the person's own answer,"COVRD, 104 features, random forest",52,14.5322,17.1086,-2.5764,-5.3724,0.2192
+Added to the person's own answer,"VRWalking, wearable and tracking",32,0.5729,0.6388,-0.0659,-0.1448,0.0147
+Added to the person's own answer,"CoReTurn, wearable, session 2 from session 1",50,12.5669,13.5615,-0.9946,-2.032,-0.0444
+Added to the person's own answer,"CoReTurn, wearable, session 3 from session 2",44,14.5352,16.5585,-2.0233,-3.9531,-0.1585
