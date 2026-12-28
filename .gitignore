@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# datasets that are downloaded separately and must not be republished here
+data/vrwalking/*
+data/coreturn/*
+data/covrd/ssq_items.csv
+data/covrd/processed_demo_info.csv
+data/covrd/all_features.csv
+!data/**/.gitkeep
+
+# LaTeX and system files
+*.aux
+*.log
+.DS_Store
+Thumbs.db

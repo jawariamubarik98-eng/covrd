@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Ask Before You Sense: code and results"
+type: software
+license: MIT
+version: 1.0.0
+authors:
+  - family-names: Ali
+    given-names: Jawaria Mubarik
+    affiliation: "University of Central Punjab, Lahore, Pakistan"
+  - family-names: Bukhari
+    given-names: Syed Tanweer Shah
+    affiliation: "University of Central Punjab, Lahore, Pakistan"
+preferred-citation:
+  type: unpublished
+  title: "Ask Before You Sense: A Cross-Participant Benchmark of Self-Report and Physiological Signals for Predicting Cybersickness in Virtual Reality"
+  year: 2026
+  notes: "Manuscript in preparation"
+  authors:
+    - family-names: Ali
+      given-names: Jawaria Mubarik
+    - family-names: Bukhari
+      given-names: Syed Tanweer Shah
